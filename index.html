@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Workflow GK Gamedev</title>
-<meta name="claude:search" content="Propozycja sposobu wspólnej pracy klubu nad grami: gdzie leżą repozytoria, jak zadanie przechodzi od issue przez agenta AI i pull request do merge, rytm tygodnia, decyzje, zasady spoilerów i kalendarz do premiery. Strona w granatowo-kremowej szacie klubowej z latarnią morską, diagramami i osią czasu. Inaczej: proces pracy zespołu, kanban na GitHubie, onboarding.">
+<meta name="claude:search" content="Plan pracy zespołu nad grą 1997: Ostatni Świt do premiery i finałowego LARP-a: stan gry, kto co robi, etapy z warunkami wyjścia, wstępny kanban, instrukcja startu w Codexie, Claude Code i Antigravity, układ folderów i notatek w repo. Strona w granatowo-kremowej szacie klubowej z latarnią morską, diagramami i osią czasu. Inaczej: plan produkcji, onboarding zespołu, tablica zadań.">
 <style>
 :root{color-scheme:light dark;
 --navy:#293040;--wax:#8C2F39;--steel:#869AB2;
@@ -111,6 +111,57 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
 @media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}
 .grid{grid-template-columns:minmax(96px,1.2fr) repeat(4,minmax(0,1fr))}.grid>div{padding:10px 3px;font-size:13px}.grid>.rh{font-size:15px}.grid svg{width:26px;height:26px}.grid small{display:none}
 .tr,.axis{grid-template-columns:minmax(96px,120px) minmax(0,1fr);gap:8px}.tr .lb{font-size:13.5px}}
+.facts{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(20px,4vw,56px);margin-top:18px}
+.facts h3{font-size:19px;padding-bottom:8px;border-bottom:2px solid var(--line);margin-bottom:4px}
+.facts ul{list-style:none;padding:0;margin:0}
+.facts li{padding:10px 0;border-bottom:1px solid var(--hair);font-size:15.5px}
+.facts li b{font-weight:600}
+.facts .miss h3{border-color:var(--accent);color:var(--accent)}
+.roles{margin-top:20px;border-top:2px solid var(--line)}
+.role{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1.3fr) minmax(0,1fr);gap:18px;padding:18px 0;border-bottom:1px solid var(--hair);align-items:start}
+.role h3{margin:0}.role h3 small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:13.5px;color:var(--soft);margin-top:4px}
+.role p{margin:0;font-size:15.5px}
+.role .no{font-size:14.5px;color:var(--soft)}
+.pill{display:inline-block;font-size:12.5px;padding:2px 8px;border-radius:99px;border:1px solid var(--hair);color:var(--soft);margin-left:6px;vertical-align:2px;font-family:"Segoe UI",system-ui,sans-serif}
+.pill.ok{border-color:var(--kc);color:var(--ink)}.pill.q{border-color:var(--accent);color:var(--accent)}
+.stages{margin-top:22px;display:grid;gap:0;border-top:2px solid var(--line)}
+.stage{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr) minmax(0,1fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--hair)}
+.stage h3{margin:0}.stage h3 small{display:block;font-family:"Segoe UI",system-ui,sans-serif;font-size:14px;color:var(--accent);margin-top:6px}
+.stage ul{margin:0;padding-left:18px;font-size:15.5px}.stage li{margin-bottom:5px}
+.stage .exit{font-size:15px}.stage .exit b{display:block;font-weight:600;margin-bottom:4px}
+.stage .who{font-size:14px;color:var(--soft);margin-top:8px}
+.board{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:18px}
+.col{flex:0 0 min(300px,82vw);scroll-snap-align:start;background:var(--box);border:1px solid var(--hair);border-radius:8px;display:flex;flex-direction:column}
+.col>h3{font-size:18px;padding:12px 14px;margin:0;border-bottom:1px solid var(--hair);display:flex;justify-content:space-between;align-items:baseline}
+.col>h3 span{font-family:"Segoe UI",system-ui,sans-serif;font-size:13px;color:var(--soft)}
+.col.dec>h3{color:var(--accent)}
+.cards{padding:10px;display:grid;gap:8px;align-content:start;max-height:620px;overflow-y:auto}
+.card{background:var(--bg);border:1px solid var(--hair);border-radius:6px;padding:10px 12px;font-size:14.5px;line-height:1.45}
+.card .id{font-size:12.5px;color:var(--soft);display:flex;gap:8px;justify-content:space-between}
+.card .id b{font-weight:600;color:var(--ink)}
+.card .ti{margin:4px 0 6px;font-size:15px}
+.card .meta{font-size:13px;color:var(--soft)}
+.card.p0 .id b{color:var(--accent)}
+.card .empty{color:var(--soft)}
+.legend{font-size:14px;color:var(--soft);margin-top:4px}
+.ctl{display:flex;gap:8px;margin-top:10px}
+.ctl button{min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;font:inherit;cursor:pointer}
+.ctl button:hover{background:var(--band)}
+@media(max-width:820px){.facts{grid-template-columns:minmax(0,1fr)}.facts .miss{margin-top:22px}
+.role,.stage{grid-template-columns:minmax(0,1fr);gap:8px}}
+.tree{font:13.5px/1.5 Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);border:1px solid var(--hair);border-radius:6px;padding:14px 16px;overflow-x:auto;margin:10px 0 0;white-space:pre}
+code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);border:1px solid var(--hair);border-radius:4px;padding:0 4px}
+.how{list-style:none;counter-reset:h;padding:0;margin:22px 0 0;border-top:2px solid var(--line)}
+.how>li{counter-increment:h;display:grid;grid-template-columns:48px minmax(0,1fr);column-gap:12px;padding:18px 0;border-bottom:1px solid var(--hair)}
+.how>li::before{content:counter(h);grid-row:span 9;font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;font-size:30px;line-height:1;color:var(--accent)}
+.how>li>b{font-weight:600;font-size:17px}
+.how>li>span{color:var(--soft);font-size:15.5px}
+.how .small{font-size:13.5px;margin-top:6px;display:block}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.tools>div{background:var(--box);border:1px solid var(--hair);border-radius:6px;padding:12px 14px}
+.tools h4{margin:0 0 4px;font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,serif;font-weight:400;font-size:18px}
+.tools p{margin:0;font-size:14.5px}
+@media(max-width:820px){.tools{grid-template-columns:minmax(0,1fr)}.how>li{grid-template-columns:34px minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -118,12 +169,12 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
 <header class="hero band">
   <div class="in">
     <div class="txt">
-      <h1>Jak robimy gry razem</h1>
-      <p class="lead" style="color:#dfe3ea">Propozycja sposobu pracy dla gamedevu Generatora Kmin. Cała praca żyje w organizacji GeneratorKmin na GitHubie, agenci AI przekazują ją sobie przez issues i pull requesty, a na grupę idzie jeden status w tygodniu. Bez calli statusowych.</p>
+      <h1>Ostatni Świt do premiery: kto, co i po kolei</h1>
+      <p class="lead" style="color:#dfe3ea">Premiera 23 lutego o 19:00, ostatnia misja odblokowuje się 28 lutego, potem dziewięć dni na finałowy LARP na WK Wiosna 2027. Wszystkie sześć misji da się już przejść, więc do premiery nie dopisujemy gry od zera: sprawdzamy ją na ludziach, pogłębiamy, oprawiamy i wydajemy.</p>
       <ul class="rules">
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M10 15.5l3.2 3.2L20 11.5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Każda praca zaczyna się od issue z kryterium „Gotowe, gdy". Bez issue nikt, ani człowiek, ani agent, nie zaczyna.</span></li>
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M15 9v7l4 3" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Przypisanie się do issue to rezerwacja. Najwyżej dwa zadania w toku na osobę.</span></li>
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M11 10h8M11 15h8M11 20h5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Autor gry ma ostatnie słowo w swojej grze: Antoni w 1997, Marcin w Legendach Kmin.</span></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M10 15.5l3.2 3.2L20 11.5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Antoni jako autor decyduje o fabule, zakresie i odbiorze. Reszta zespołu wykonuje, testuje i pilnuje terminów.</span></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M15 9v7l4 3" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Każda praca to karta z kryterium „Gotowe, gdy". Przypisanie się do karty to rezerwacja, najwyżej dwie w toku na osobę.</span></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M11 10h8M11 15h8M11 20h5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Etap kończy się warunkiem, nie datą. Gdy warunek nie jest spełniony, proponujemy ciąć zakres, a nie przesuwać premierę.</span></li>
       </ul>
     </div>
     <svg class="medal" viewBox="0 0 400 400" role="img" aria-label="Medalion klubu z latarnią morską">
@@ -149,12 +200,119 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
 </header>
 
 <nav class="scroll" aria-label="Sekcje">
-  <a href="#gdzie">Gdzie co leży</a><a href="#droga">Droga zadania</a><a href="#tydzien">Tydzień</a><a href="#decyzje">Decyzje</a><a href="#spoilery">Spoilery</a><a href="#kalendarz">Kalendarz</a><a href="#teraz">Co teraz</a>
+  <a href="#stan">Gdzie jesteśmy</a><a href="#kto">Kto co</a><a href="#etapy">Etapy</a><a href="#kanban">Kanban</a><a href="#start">Jak zacząć</a><a href="#gdzie">Repo</a><a href="#foldery">Foldery i notatki</a><a href="#droga">Droga zadania</a><a href="#decyzje">Decyzje</a><a href="#spoilery">Spoilery</a><a href="#teraz">Co teraz</a>
 </nav>
 
-<section id="gdzie" class="band">
+<section id="stan" class="band">
   <div>
-    <h2><span class="roman">I</span>Wszystko w GeneratorKmin, każda gra w swoim repo</h2>
+    <h2><span class="roman">I</span>Gra przechodzi od M1 do M6, brakuje dowodu, że da się w nią grać bez autora</h2>
+    <p>Stan repo na 3 grudnia, wersja rev181. Od tego dnia nie było nowych commitów, a tablica zadań stoi na 16 listopada.</p>
+    <div class="facts">
+      <div><h3>Jest</h3><ul>
+        <li><b>Wersja testowa rev181</b> pod publicznym linkiem dla znajomych.</li>
+        <li><b>Główny wątek M1-M6</b> przechodzi od początku do końca (odbiór rev180).</li>
+        <li><b>551 testów</b> automatycznych i walidatory przechodzą lokalnie.</li>
+        <li><b>Przejścia na 63 scenach</b>, 134 trasy odebrane w przeglądarce.</li>
+        <li><b>Oczekiwanie na premiery</b> kolejnych misji działa z zapisem, plecakiem i mapą.</li>
+        <li><b>Plecak pokazuje cel</b> bieżącej misji, sprawy mieszkańców mają trwałe skutki.</li>
+      </ul></div>
+      <div class="miss"><h3>Brakuje</h3><ul>
+        <li><b>Przejścia nowej gry</b> przez kogoś spoza projektu i pomiaru długości (cel 4-6 godzin).</li>
+        <li><b>Testów z 5-8 nowymi graczami</b>, o które prosi audyt z 1 grudnia.</li>
+        <li><b>Zatwierdzonego zakresu premiery</b> (D-01) i decyzji o multiplayerze.</li>
+        <li><b>CI, ochrony main i wydania</b>, które nie zależy od jednego konta i jednego laptopa.</li>
+        <li><b>Licencji i oceny ryzyka prawnego</b> przed publikacją dla szerszego grona.</li>
+        <li><b>Pakietów C-G planu rozbudowy</b>: walka, gospodarka, sprawy, pogłębienie misji, oprawa.</li>
+      </ul></div>
+    </div>
+    <p class="note">Kamienie milowe w tablicy 1997 (M3 do 21.12, M4 do 17.01 i dalej) pisano, gdy misje 3-6 były szkicami. Od rev180 wszystkie się przechodzą, dlatego proponujemy zastąpić je etapami z sekcji III.</p>
+  </div>
+</section>
+
+<section id="kto" class="band cream">
+  <div>
+    <h2><span class="roman">II</span>Kto co robi, a czego nie dotyka</h2>
+    <p>Propozycja do potwierdzenia przez każdą osobę. Oznaczenie „?" znaczy, że rola czeka na deklarację.</p>
+    <div class="roles">
+      <div class="role"><h3>Antoni<small>autor 1997</small></h3><p>Decyduje o zakresie, fabule i kanonie. Odbiera karty z kolumny „Do akceptacji". Prowadzi swoich agentów przy treści misji, scenach i dialogach. Zatwierdza wersję premierową.</p><p class="no">Nie musi pilnować tablicy, CI, wydań ani organizować testów.</p></div>
+      <div class="role"><h3>Marcin <span class="pill ok">wchodzi</span><small>prowadzący</small></h3><p>Tablica i kolejność prac, status tygodnia, testy z graczami (rekrutacja, protokół, raport). Interfejs w szacie „papier Henryka": pierwsze minuty gry, ekran końca misji. Równolegle Legendy Kmin.</p><p class="no">Nie zmienia fabuły ani zakresu bez decyzji Antoniego.</p></div>
+      <div class="role"><h3>Karol <span class="pill q">?</span><small>infrastruktura</small></h3><p>CI i ochrona main, testy E2E w przeglądarce, wydanie z GitHub Actions, szybsze wczytywanie, próba wydania i plan wycofania.</p><p class="no">Nie dotyka treści misji ani tekstów.</p></div>
+      <div class="role"><h3>Julian <span class="pill q">?</span><small>przebiegi i treść</small></h3><p>Pełne przejścia kampanii z pomiarem czasu, zgłoszenia błędów, sprawy mieszkańców według planu rozbudowy.</p><p class="no">Tylko jeśli rezygnuje z grania w premierę: ta rola zna całą fabułę.</p></div>
+      <div class="role"><h3>Adrian <span class="pill ok">potwierdzone</span><small>LARP, konsultacje</small></h3><p>Nie ma dostępu do repo 1997. Gra w premierę jak inni. Od 28 lutego wieczorem dostaje pakiet przekazania i w dziewięć dni przygotowuje finał na WK Wiosna 2027.</p><p class="no">Nie testuje 1997 przed premierą.</p></div>
+      <div class="role"><h3>Testerzy <span class="pill q">5-8 osób</span><small>spoza zespołu</small></h3><p>Dwie rundy: po świętach i na początku lutego. Grają bez podpowiedzi, obserwator zapisuje, gdzie utknęli, potem krótka ankieta.</p><p class="no">Najlepiej osoby, które i tak nie zagrają w premierę jako nowe.</p></div>
+      <div class="role"><h3>Agenci AI<small>wykonawcy</small></h3><p>Codex przy Antonim, Claude przy Marcinie, inne według uznania. Pracują tylko na kartach, commit kończy się linią „Wykonawca:".</p><p class="no">Nie rozstrzygają pytań projektowych: zakładają decyzję i czekają.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="etapy" class="band">
+  <div>
+    <h2><span class="roman">III</span>Siedem etapów do premiery i LARP-a</h2>
+    <p>Każdy etap ma warunek wyjścia. Daty to propozycja, w środku są święta, więc etap 1 jest dłuższy.</p>
+    <div class="tl" id="tl"></div>
+    <div class="stages">
+      <div class="stage"><h3>0. Porządek<small>14-20 grudnia</small></h3>
+        <ul><li>Antoni zatwierdza zakres premiery i te etapy (D-01).</li><li>Decyzja o multiplayerze: hub, Legendy Kmin albo po premierze (D-10).</li><li>Tablica odpowiada stanowi repo, zmergowane karty zamknięte.</li><li>CI na każdym PR i ochrona main.</li><li>Skład, role i dostępy, bez osób grających w premierę.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>D-01 jest zamknięte i każdy wie, co bierze w etapie 1.<div class="who">Antoni, Marcin, Karol</div></div></div>
+      <div class="stage"><h3>1. Przejście i pierwsze testy<small>21 grudnia - 10 stycznia</small></h3>
+        <ul><li>Pełne przejście nowej gry M1-M6 z pomiarem czasu każdej misji.</li><li>Runda testów z 5-8 osobami według protokołu z audytu, raport blokad.</li><li>Testy E2E najważniejszych ścieżek w przeglądarce.</li><li>Wydanie wersji testowej z GitHub Actions na hostingu, który obsługuje media (HTTP Range).</li><li>Pierwsze wczytanie gry poniżej 3 sekund.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>jest lista blokad z testów, zmierzony czas gry i wydanie bez ręcznych kroków.<div class="who">Marcin, Julian, Karol</div></div></div>
+      <div class="stage"><h3>2. Pogłębienie według testów<small>11-31 stycznia</small></h3>
+        <ul><li>Najpierw blokady i niezrozumienia z pierwszej rundy.</li><li>Pierwsze minuty gry i ekran końca misji.</li><li>Pogłębienie misji tam, gdzie testy pokazały pustkę, jedna karta na misję.</li><li>Sprawy mieszkańców, walka, gospodarka: tylko w zakresie, którego wymagają testy.</li><li>Dziennik nie zdradza przyszłych misji (D-02).</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>Antoni odebrał wszystkie sześć misji na nowym zapisie. Jeśli do 31.01 się nie da, jawna decyzja o cięciu zakresu.<div class="who">Antoni z agentami, Marcin, Julian</div></div></div>
+      <div class="stage"><h3>3. Oprawa i druga runda<small>1-15 lutego</small></h3>
+        <ul><li>Głosy kluczowych kwestii, dźwięk otoczenia, animatik między misjami, w limicie 25 USD.</li><li>Wymiana starszych grafik i głosów z porzuconego wariantu fabuły.</li><li>Licencje (THIRD-PARTY.md) i decyzja o ryzyku prawnym (D-03).</li><li>Druga runda testów: cała kampania z zegarem premierowym.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>nie ma znanych blokerów, licencje są zamknięte, a od 1.02 nie weszła żadna nowa mechanika.<div class="who">Antoni, Marcin, testerzy</div></div></div>
+      <div class="stage"><h3>4. Zamrożenie<small>16-22 lutego</small></h3>
+        <ul><li>Próba wydania z czystego checkoutu na docelowym hostingu.</li><li>Test zegara: sześć odblokowań o 19:00 na przestawionej dacie.</li><li>Kopia zapasowa i sposób wycofania wadliwego wydania.</li><li>Tylko poprawki blokerów, każda przez PR i CI.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>Antoni zatwierdza wersję premierową.<div class="who">Karol, Antoni</div></div></div>
+      <div class="stage"><h3>5. Premiera i dyżur<small>23-28 lutego</small></h3>
+        <ul><li>Codziennie o 19:00 odblokowuje się kolejna misja.</li><li>Dyżur na zmianę: kto naprawia, kto wydaje poprawkę, kto odpowiada graczom.</li><li>Zgłoszenia graczy przez jeden formularz albo szablon błędu.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>ścieżka online zamyka się 28 lutego.<div class="who">wszyscy z zespołu 1997</div></div></div>
+      <div class="stage"><h3>6. Przekazanie do LARP<small>28 lutego - 9 marca</small></h3>
+        <ul><li>28.02 wieczorem Adrian dostaje pakiet: zakończenie, otwarte wątki, co odkryli gracze.</li><li>Zapisy gry są lokalne w przeglądarkach graczy, więc to, co odkryli, trzeba zebrać osobno (decyzja D-12 jeszcze w etapie 1).</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>Adrian potwierdza odbiór materiału.<div class="who">Antoni, Adrian</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="kanban" class="band cream">
+  <div>
+    <h2><span class="roman">IV</span>Kanban wstępny 1997</h2>
+    <p>Ułożony z tablicy w repo, planu rozbudowy z 1 grudnia i audytu. Numery T- i D- do T-032 i D-09 pochodzą z tablicy, wyższe są nowe. Tytuły są celowo techniczne, bez fabuły, bo ta strona jest publiczna. Po decyzjach z etapu 0 karty przechodzą do repo jako issues albo do TABLICA.md.</p>
+    <div class="ctl"><button type="button" id="kprev" aria-label="Poprzednia kolumna">&#8592;</button><button type="button" id="knext" aria-label="Następna kolumna">&#8594;</button></div>
+    <div class="board" id="board" tabindex="0" aria-label="Kanban, przewijany w bok"></div>
+    <p class="legend">E0-E6 to etap z sekcji III, S, M i L to rozmiar, czerwony numer to priorytet P0 (blokuje premierę).</p>
+  </div>
+</section>
+
+<section id="start" class="band">
+  <div>
+    <h2><span class="roman">V</span>Jak zacząć: od zaproszenia do pierwszego pull requestu</h2>
+    <p>Instrukcja dla każdej osoby w zespole, niezależnie od narzędzia. Pierwsza sesja to jedno małe zadanie: dopisanie siebie do pliku zespołu. Sprawdza przy okazji, że dostęp, agent i pull request działają.</p>
+    <ol class="how">
+      <li><b>Przyjmij zaproszenie</b><span>Mail z GitHuba do organizacji GeneratorKmin albo do repo. Bez tego agent nie sklonuje repo. Kto gra w premierę 1997, dostaje tylko repo gamedev i legendy-kmin.</span></li>
+      <li><b>Załóż nowe środowisko na repo</b><span>Osobny projekt tylko na tę pracę, żeby agent nie mieszał jej z innymi rzeczami.</span>
+        <div class="tools">
+          <div><h4>Claude Code</h4><p>Sklonuj repo i otwórz folder: w aplikacji nowa sesja na tym folderze, w terminalu <code>claude</code> w katalogu repo.</p></div>
+          <div><h4>Codex</h4><p>Lokalnie: sklonuj repo i uruchom Codexa w jego katalogu. W chmurze: podłącz konto GitHub i wybierz repo jako środowisko.</p></div>
+          <div><h4>Antigravity</h4><p>Sklonuj repo i otwórz folder jako nowy workspace, agent pracuje w tym workspace.</p></div>
+        </div>
+<pre class="tree" id="clone">git clone https://github.com/GeneratorKmin/gamedev.git
+git clone https://github.com/GeneratorKmin/1997.git</pre>
+        <span class="small">Adresy zadziałają po założeniu repo w organizacji (decyzja D-11). Do tego czasu 1997 jest w repo Antoniego.</span></li>
+      <li><b>Pierwsza wiadomość do agenta</b><span>Wklej link do tej strony i prompt startowy z sekcji VII. Agent czyta zasady, notatki z 01_INBOX i otwarte decyzje.</span></li>
+      <li><b>Zapytaj, co jest do zrobienia</b><span>Na przykład: „Pokaż karty do wzięcia w etapie 1 dla roli infrastruktura, bez przypisanego właściciela". Wybierasz jedną, przypisujesz się (to rezerwacja) i dopiero wtedy agent zaczyna.</span></li>
+      <li><b>Pracuj na karcie</b><span>Agent tworzy gałąź, robi zmianę, uruchamia testy (<code>npm test</code> w 1997) i otwiera pull request z „Closes" i numerem karty. Pytanie o fabułę albo zakres zamienia w decyzję, zamiast zgadywać.</span></li>
+      <li><b>Zamknij sesję</b><span>Notatka w 01_INBOX/&lt;Ty&gt;/ według wzoru A-D, a na grupę jedna linijka z nazwą notatki. Review i merge robi właściciel obszaru, nie Ty.</span></li>
+    </ol>
+    <p class="note">Potrzebne: konto GitHub, git, a do pracy z kodem 1997 Node 22. Narzędzie AI dowolne, ważne, żeby agent miał dostęp do sklonowanego folderu i mógł uruchamiać polecenia.</p>
+  </div>
+</section>
+
+<section id="gdzie" class="band cream">
+  <div>
+    <h2><span class="roman">VI</span>Wszystko w GeneratorKmin, każda gra w swoim repo</h2>
     <p>Zadania gry mieszkają w repo tej gry, bo tam jest kod: pull request z dopiskiem „Closes #12" sam zamyka zadanie. Repo <b>gamedev</b> trzyma tylko sprawy wspólne. Jedna tablica zbiera karty ze wszystkich repo, więc nikt nie skacze między nimi, żeby zobaczyć stan.</p>
     <figure>
       <div class="wide">
@@ -203,9 +361,83 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
   </div>
 </section>
 
+<section id="foldery" class="band">
+  <div>
+    <h2><span class="roman">VII</span>Notatki wymieniamy w repo, w jednym stałym układzie folderów</h2>
+    <p>Model sprawdzony przy wspólnej pracy na odległość z agentami po obu stronach: każdy po sesji zostawia jedną datowaną notatkę w swoim folderze INBOX, oryginałów nikt nie edytuje, każda otwarta sprawa ma jeden plik, do którego tylko się dopisuje. Agent na starcie czyta nowe notatki, więc nikt nie musi nikomu niczego streszczać na grupie.</p>
+    <div class="two" style="margin-top:20px">
+      <div>
+        <h3>Repo gry, np. 1997</h3>
+<pre class="tree">1997/
+├── 00_START.md         zasady, prompt startowy
+├── AGENTS.md           zasady dla agentów
+├── TABLICA.md          albo issues na GitHubie
+├── prototype/ hub/ tools/ tests/
+│                       kod, bez zmian
+├── 01_INBOX/           notatka po każdej sesji
+│   ├── antoni/   2026-12-20_m3-dialogi.md
+│   ├── marcin/   2026-12-21_testy-runda1.md
+│   ├── karol/
+│   └── julian/
+├── 02_DECYZJE/         D-01_zakres.md ...
+│                       jeden plik na decyzję,
+│                       tylko dopisywanie
+├── 03_ODBIORY/         T-032/ODBIOR.md ...
+│                       raport z każdej karty
+├── 04_PLANY/           zatwierdzone plany
+├── 05_KANON/           wskazanie, co obowiązuje
+│                       (pełny kanon na Drive)
+└── 99_ARCHIWUM/        stare raporty i plany</pre>
+      </div>
+      <div>
+        <h3>Repo gamedev i Drive</h3>
+<pre class="tree">gamedev/                bez fabuły 1997
+├── 00_START.md
+├── AGENTS.md           baza dla wszystkich gier
+├── 01_INBOX/<osoba>/   sprawy wspólne
+├── 02_DECYZJE/         między grami, np. D-10
+├── 03_ZESPOL.md        role, czas, dostępy
+└── 99_ARCHIWUM/
+
+Drive: GK Gamedev/
+├── 01_ORYGINALY/       surowe zdjęcia, nagrania,
+│                       nigdy nie edytowane
+├── 02_ASSETY_GRY/      gotowe do repo, z licencją
+├── 03_WYDANIA/         paczki wydań i kopie
+└── INDEKS.csv          plik, źródło, licencja,
+                        kto wgrał, gdzie użyty</pre>
+        <h3 style="margin-top:22px">Notatka z sesji</h3>
+        <p style="font-size:15.5px">Plik <code>RRRR-MM-DD_temat.md</code> w swoim folderze INBOX, cztery części: <b>A</b> co się zmieniło (było, jest), <b>B</b> nowe materiały i gdzie leżą, <b>C</b> konflikty i wątpliwości, <b>D</b> prośby do konkretnych osób. Same fakty, bez uprzejmości, bo czytają to głównie agenci.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:30px">Jedna sesja pracy</h3>
+    <ol class="steps">
+      <li><b>Czytasz</b><span>00_START, nowe notatki w 01_INBOX od Twojej ostatniej, swoje karty i decyzje, na które czekasz.</span></li>
+      <li><b>Pracujesz</b><span>Na karcie, na swojej gałęzi, tylko w plikach zarezerwowanych w karcie.</span></li>
+      <li><b>Zostawiasz ślad</b><span>PR z „Closes", raport w 03_ODBIORY, dopisek w 02_DECYZJE, jeśli coś rozstrzygnięto.</span></li>
+      <li><b>Notatka i sygnał</b><span>Jedna notatka w 01_INBOX/&lt;Ty&gt;/, a na grupę jedna linijka: „Nowa notatka: 2026-12-21_testy-runda1".</span></li>
+    </ol>
+    <h3 style="margin-top:30px">Prompt na start sesji, ten sam dla każdego agenta</h3>
+    <div class="ctl" style="margin-top:6px"><button type="button" id="copy">Kopiuj prompt</button><span id="copied" class="legend" aria-live="polite" style="align-self:center"></span></div>
+<pre class="tree" id="prompt">Wspólna praca nad grą w repo GK Gamedev. Zanim cokolwiek zrobisz:
+1. Przeczytaj 00_START.md i AGENTS.md (bazowy z repo gamedev i ten z repo gry).
+2. Przeczytaj wszystkie notatki w 01_INBOX nowsze niż moja ostatnia,
+   moje karty i otwarte decyzje w 02_DECYZJE, które dotyczą moich kart.
+3. Wypisz: co się zmieniło od mojej ostatniej sesji, prośby skierowane do mnie,
+   konflikty z tym, co robię.
+Zasady: pracujesz tylko na jednej karcie i tylko w plikach w niej zarezerwowanych;
+nie edytujesz cudzych notatek ani plików w 01_ORYGINALY; do 02_DECYZJE tylko dopisujesz;
+pytanie projektowe (fabuła, zakres, zasady, wygląd) to nowa decyzja, nie zgadywanie.
+Na koniec: PR z "Closes", raport w 03_ODBIORY/&lt;karta&gt;/, jedna notatka
+01_INBOX/&lt;ja&gt;/RRRR-MM-DD_temat.md z częściami A zmiany, B materiały,
+C konflikty, D prośby.</pre>
+    <p class="note">Dziś w repo 1997 jest ponad 150 plików w agent/. Proponujemy ich nie przenosić hurtem: nowe rzeczy trafiają już do nowych folderów, a stare raporty przechodzą do 99_ARCHIWUM przy okazji porządków (karta T-046).</p>
+  </div>
+</section>
+
 <section id="droga" class="band cream">
   <div>
-    <h2><span class="roman">II</span>Zadanie przechodzi przez trzy ręce, a tablica przesuwa się sama</h2>
+    <h2><span class="roman">VIII</span>Zadanie przechodzi przez trzy ręce, a tablica przesuwa się sama</h2>
     <p>Człowiek wybiera i zatwierdza, agent wykonuje, GitHub pilnuje porządku. Nikt nie przesuwa kart ręcznie i nikt nie pisze na grupie „zrobiłem".</p>
     <figure>
       <div class="wide">
@@ -272,17 +504,9 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
   </div>
 </section>
 
-<section id="tydzien" class="band">
+<section id="decyzje" class="band">
   <div>
-    <h2><span class="roman">III</span>Tydzień bez spotkań, z jednym statusem w niedzielę</h2>
-    <p>Każdy pracuje, kiedy ma czas. Żeby weekendowe dopalanie niewykorzystanych tokenów nie kończyło się zderzeniami, zadania na weekend rezerwujemy w czwartek.</p>
-    <div class="week" id="week"></div>
-  </div>
-</section>
-
-<section id="decyzje" class="band cream">
-  <div>
-    <h2><span class="roman">IV</span>Agent nie zgaduje: pytanie projektowe staje się decyzją</h2>
+    <h2><span class="roman">IX</span>Agent nie zgaduje: pytanie projektowe staje się decyzją</h2>
     <p>Zasady gry, fabuła, zakres i wygląd to sprawy ludzi. Agent, który na nie trafi, zatrzymuje się i zostawia pytanie w formie, na którą da się odpowiedzieć jednym komentarzem.</p>
     <ol class="steps">
       <li><b>Pytanie zamiast zgadywania</b><span>Agent zakłada issue „Decyzja": opcje, skutki każdej, rekomendacja, kto decyduje.</span></li>
@@ -293,9 +517,9 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
   </div>
 </section>
 
-<section id="spoilery" class="band">
+<section id="spoilery" class="band cream">
   <div>
-    <h2><span class="roman">V</span>Fabuły 1997 nie da się ukryć w plikach, więc dzielimy ludzi</h2>
+    <h2><span class="roman">X</span>Fabuły 1997 nie da się ukryć w plikach, więc dzielimy ludzi</h2>
     <p>Historia 1997 jest wszędzie: w zasadach dla agentów, na tablicy zadań, w dokumentach i w kodzie dialogów. GitHub nie pozwala ukryć części repo przed kimś, kto ma do niego dostęp. Kto chce zagrać w premierę, nie dostaje repo 1997.</p>
     <div class="grid" id="spoil" role="table" aria-label="Kto widzi które repo"></div>
     <div class="two" style="margin-top:26px">
@@ -305,23 +529,17 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
   </div>
 </section>
 
-<section id="kalendarz" class="band cream">
-  <div>
-    <h2><span class="roman">VI</span>Do końca ścieżki online zostało jedenaście tygodni</h2>
-    <p>Premiera 1997 jest 23 lutego o 19:00, misje odblokowują się codziennie do 28 lutego. Potem Adrian potrzebuje dziewięciu dni na przygotowanie finałowego LARP-a na WK Wiosna 2027.</p>
-    <div class="tl" id="tl"></div>
-    <p class="note">Daty misji M3-M6 to propozycja z tablicy 1997 (decyzja D-01), jeszcze niezatwierdzona przez Antoniego. Termin pierwszego wydania Legend Kmin czeka na decyzję: przed 1997, razem z nim jako jego multiplayer albo po LARP.</p>
-  </div>
-</section>
-
 <section id="teraz" class="band">
   <div>
-    <h2><span class="roman">VII</span>Co jest potrzebne teraz, do środy 16 grudnia</h2>
+    <h2><span class="roman">XI</span>Co jest potrzebne teraz, do środy 16 grudnia</h2>
+    <p>Bez tych odpowiedzi etap 0 nie ruszy, a każdy tydzień zwłoki zjada czas na testy z ludźmi.</p>
     <div class="asks">
-      <div class="ask"><h3>Każdy z Was</h3><ul><li>Wchodzę albo nie wchodzę. Oba są w porządku.</li><li>Ile godzin tygodniowo realnie, jaki obszar (silnik, karty i balans, grafika, testy, infrastruktura).</li><li>Login na GitHubie i czy chcesz zagrać w premierę 1997 (wtedy bez dostępu do jego repo).</li></ul></div>
-      <div class="ask"><h3>Antoni</h3><ul><li>Czy 1997 przechodzi do GeneratorKmin, czy zostaje u Ciebie z dostępem dla zespołu.</li><li>Czy tablica w pliku przechodzi na issues, czy zostaje, a my pomagamy ją aktualizować.</li><li>Czy włączamy CI i wymóg pull requestu do main.</li><li>Kto dostaje dostęp do repo 1997.</li><li>Zakres premiery i multiplayer: hub czy Legendy Kmin.</li></ul></div>
+      <div class="ask"><h3>Każdy z Was</h3><ul><li>Wchodzę albo nie wchodzę. Oba są w porządku.</li><li>Ile godzin tygodniowo realnie do końca lutego i którą rolę z sekcji II bierzesz.</li><li>Login na GitHubie i czy grasz w premierę 1997. Kto gra, ten nie dostaje repo 1997 i nie testuje przed premierą.</li></ul></div>
+      <div class="ask"><h3>Antoni</h3><ul><li>D-01: czy etapy z sekcji III zastępują kamienie milowe z tablicy.</li><li>D-10: multiplayer na premierę, Legendy Kmin czy po premierze.</li><li>D-11: repo w GeneratorKmin czy u Ciebie, karty jako issues czy w TABLICA.md, CI i wymóg PR do main.</li><li>Zamknięcie kart T-029 do T-032, które od 3.12 czekają w „Do akceptacji".</li><li>Który dokument jest obowiązującym kanonem dla wykonawców.</li></ul></div>
+      <div class="ask"><h3>Karol</h3><ul><li>Czy bierzesz infrastrukturę: CI, wydanie z GitHub Actions, testy E2E, szybsze wczytywanie, próbę wydania.</li></ul></div>
+      <div class="ask"><h3>Julian</h3><ul><li>Czy wchodzisz do produkcji 1997 (przebiegi, błędy, sprawy mieszkańców) i czy rezygnujesz z grania w premierę.</li></ul></div>
       <div class="ask"><h3>Właściciel GeneratorKmin</h3><ul><li>Domyślny dostęp członków ustawiony na „brak".</li><li>Zespoły gamedev i gamedev-1997, zaproszenia dla nowych osób, albo rola admina dla Marcina.</li></ul></div>
-      <div class="ask"><h3>Marcin</h3><ul><li>Zakłada repo gamedev i tablicę Gamedev, przenosi Legendy Kmin na GitHuba.</li><li>Zakłada pierwsze zadania z gotowej listy i wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
+      <div class="ask"><h3>Marcin</h3><ul><li>Uaktualnia tablicę 1997 (T-033) i zakłada nowe karty z sekcji IV po decyzjach Antoniego.</li><li>Zbiera 5-8 testerów spoza grających na rundę po świętach.</li><li>Wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
     </div>
   </div>
 </section>
@@ -336,15 +554,6 @@ footer .motto{font-family:"Palatino Linotype","Book Antiqua",Palatino,Georgia,se
 <script>
 {
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const days=[
- ['Poniedziałek','Pracujesz, kiedy masz czas. Bez spotkań.',''],
- ['Wtorek','Review PR-ów w swoim obszarze.',''],
- ['Środa','Odpowiedzi na decyzje, jeśli jakaś czeka na Ciebie.',''],
- ['Czwartek','Rezerwujesz zadania na weekend: przypisujesz się do issue.','mark'],
- ['Piątek','Okno na tokeny: agenci pracują na zarezerwowanych zadaniach.','hot'],
- ['Sobota','Okno na tokeny, PR-y do review.','hot'],
- ['Niedziela','Domykanie PR-ów. Wieczorem status tygodnia na grupę.','hot']];
-document.getElementById('week').innerHTML=days.map(d=>`<div class="day ${d[2]}"><b>${esc(d[0])}</b><span>${esc(d[1])}</span></div>`).join('');
 
 const seal=(k)=>k==='y'
  ?'<svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15" fill="#293040"/><circle cx="17" cy="17" r="11" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.4"/><path d="M11.5 17.5l3.5 3.5 7.5-8" fill="none" stroke="#FCF4CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
@@ -360,23 +569,80 @@ for(const r of rows){g+=`<div class="rh" role="rowheader">${esc(r[0])}</div>`+r.
 document.getElementById('spoil').innerHTML=g;
 
 const D=(y,m,d)=>new Date(y,m-1,d);
-const start=D(2026,12,13),end=D(2027,3,12),span=(end-start)/864e5;
+const start=D(2026,12,14),end=D(2027,3,10),span=(end-start)/864e5;
 const pos=d=>((d-start)/864e5/span*100).toFixed(2);
 const items=[
- ['Start studia','skład, repo, tablica',[D(2026,12,13),D(2026,12,20)],'k'],
- ['M3','propozycja D-01',[D(2026,12,21)],''],
- ['M4','propozycja D-01',[D(2027,1,17)],''],
- ['M5','propozycja D-01',[D(2027,1,31)],''],
- ['M6','propozycja D-01',[D(2027,2,14)],''],
- ['Zamrożenie 1997','próba wydania',[D(2027,2,16),D(2027,2,22)],'k'],
- ['Premiera 1997','23.02, 19:00',[D(2027,2,23)],'w'],
- ['Ścieżka online','misje do 28.02',[D(2027,2,23),D(2027,2,28)],'w'],
- ['Przygotowanie LARP','9 dni, Adrian',[D(2027,3,1),D(2027,3,9)],'']];
-const tl=items.map(([a,b,ds,k])=>{
- const m=ds.length>1?`<div class="bar ${k}" style="left:${pos(ds[0])}%;width:${Math.max(1,pos(ds[1])-pos(ds[0]))}%"></div>`:`<div class="dot ${k}" style="left:${pos(ds[0])}%"></div>`;
- return `<div class="tr"><div class="lb">${esc(a)}<small>${esc(b)}</small></div><div class="trk">${m}</div></div>`}).join('');
-const ticks=[[D(2026,12,13),'13.12'],[D(2027,1,1),'1.01'],[D(2027,2,1),'1.02'],[D(2027,3,1),'1.03']];
+ ['0. Porządek','14-20.12',[D(2026,12,14),D(2026,12,20)],'k'],
+ ['1. Przejście i testy','21.12-10.01',[D(2026,12,21),D(2027,1,10)],''],
+ ['2. Pogłębienie','11-31.01',[D(2027,1,11),D(2027,1,31)],''],
+ ['3. Oprawa, 2. runda','1-15.02',[D(2027,2,1),D(2027,2,15)],''],
+ ['4. Zamrożenie','16-22.02',[D(2027,2,16),D(2027,2,22)],'k'],
+ ['5. Premiera','23.02, 19:00',[D(2027,2,23),D(2027,2,28)],'w'],
+ ['6. Przekazanie LARP','do 9.03',[D(2027,2,28),D(2027,3,9)],'w']];
+const tl=items.map(([a,b,ds,k])=>`<div class="tr"><div class="lb">${esc(a)}<small>${esc(b)}</small></div><div class="trk"><div class="bar ${k}" style="left:${pos(ds[0])}%;width:${Math.max(1,pos(ds[1])-pos(ds[0]))}%"></div></div></div>`).join('');
+const ticks=[[D(2026,12,14),'14.12'],[D(2027,1,1),'1.01'],[D(2027,2,1),'1.02'],[D(2027,3,1),'1.03']];
 document.getElementById('tl').innerHTML=tl+`<div class="axis"><div></div><div class="ticks">${ticks.map(([d,l])=>`<span style="left:${pos(d)}%">${l}</span>`).join('')}</div></div>`;
+
+const K=[
+ ['Do decyzji','dec','Antoni rozstrzyga, reszta czeka albo bierze inne karty',[
+  ['D-01','Zakres premiery i etapy zamiast starych kamieni','Antoni','E0','S',1],
+  ['D-10','Multiplayer na premierę: hub, Legendy Kmin czy później','Antoni + Marcin','E0','S',1],
+  ['D-11','Model pracy: repo w GeneratorKmin, karty jako issues, CI','Antoni','E0','S',1],
+  ['D-12','Co zbieramy od graczy na potrzeby LARP-a','Antoni + Adrian','E1','S',0],
+  ['D-02','Dziennik bez tytułów przyszłych misji','Antoni','E2','S',0],
+  ['D-13','Przegląd D-04, D-07, D-08: co nadal blokuje','Antoni','E1','S',0],
+  ['D-03','Ryzyko prawne: wizerunki realnych osób','Antoni','E3','S',1]]],
+ ['Do wzięcia','','w kolejności etapów',[
+  ['T-033','Uaktualnić tablicę, zamknąć zmergowane karty','Marcin','E0','S',1],
+  ['T-003','CI na każdym PR i ochrona main','Karol?','E0','S',1],
+  ['T-034','Wskazać jedno obowiązujące źródło kanonu','Antoni','E0','S',0],
+  ['T-046','Układ folderów 00-99 i 00_START.md','Marcin','E0','S',0],
+  ['T-035','Pełne przejście nowej gry M1-M6 z pomiarem czasu','Julian?','E1','M',1],
+  ['T-036','Runda testów z 5-8 nowymi graczami','Marcin','E1','M',1],
+  ['T-037','Wydanie z GitHub Actions, hosting z HTTP Range','Karol?','E1','M',1],
+  ['T-008','Testy E2E najważniejszych ścieżek','Karol?','E1','M',0],
+  ['T-014','Pierwsze wczytanie poniżej 3 sekund','Karol?','E1','M',0],
+  ['T-038','Poprawki blokad z pierwszej rundy testów','Antoni + agenci','E2','L',1],
+  ['T-017','Pierwsze minuty gry','Marcin','E2','M',0],
+  ['T-007','Ekran końca misji','Marcin','E2','M',0],
+  ['T-039','Pogłębienie misji według testów, karta na misję','Antoni + agenci','E2','L',0],
+  ['T-015','Sprawy mieszkańców do ośmiu','Julian?','E2','L',0],
+  ['T-040','Walka w minimalnym zakresie','?','E2','M',0],
+  ['T-004','Rejestr przedmiotów i gospodarka','?','E2','L',0],
+  ['T-041','Oprawa: głosy, dźwięk otoczenia, animatik','Antoni + ?','E3','L',0],
+  ['T-013','Wymiana grafik i głosów z porzuconego wariantu','?','E3','M',0],
+  ['T-018','Licencje i THIRD-PARTY.md','?','E3','M',1],
+  ['T-042','Druga runda testów z zegarem premierowym','Marcin','E3','M',1],
+  ['T-043','Próba wydania, test zegara, kopia i wycofanie','Karol?','E4','M',1],
+  ['T-044','Dyżur premierowy 23-28.02','zespół 1997','E5','S',1],
+  ['T-045','Pakiet przekazania do LARP','Antoni','E6','S',1]]],
+ ['W toku','','limit: dwie karty na osobę',[]],
+ ['Do akceptacji','','zmergowane, Antoni zamyka',[
+  ['T-029','README i instrukcja testowania','Codex','3.12','S',0],
+  ['T-030','Publikacja rev179 do main','Codex','3.12','M',0],
+  ['T-031','Kalibracja skali postaci rev180','Codex','3.12','M',0],
+  ['T-032','Publikacja rev181 dla testerów','Codex','3.12','M',0]]],
+ ['Zrobione','','do 3 grudnia',[
+  ['T-001','Szata „papier Henryka" i tablica (PR #1)','Marcin','16.11','M',0],
+  ['T-026','Scalenie kampanii SP rev175 (PR #2)','Codex','2.12','L',0],
+  ['','Portale na 63 scenach, 134 trasy','Codex','3.12','L',0],
+  ['','Plan SP: pakiety A i B','Codex','2.12','L',0],
+  ['','Cel misji w plecaku, oczekiwanie na premiery','Codex','2.12','M',0]]],
+ ['Wstrzymane','','czekają na D-10',[
+  ['T-019','Konta graczy w multiplayerze','?','po D-10','M',0],
+  ['T-025','Zasady pojedynków','Antoni','po D-10','M',0],
+  ['T-047','Silnik pojedynków na serwerze (dawne drugie T-026)','?','po D-10','L',0],
+  ['T-027','Ekran pojedynku','?','po D-10','M',0],
+  ['T-028','Wyzwania i ranking','?','po D-10','M',0],
+  ['T-020','Szata w hubie multiplayera','?','po D-10','S',0]]]];
+document.getElementById('board').innerHTML=K.map(([n,c,sub,cards])=>`<div class="col ${c}"><h3>${esc(n)}<span>${cards.length}</span></h3><div class="cards">${cards.length?'':'<div class="card"><span class="empty">Nic od 3 grudnia. Pierwsze karty wejdą po decyzjach z etapu 0.</span></div>'}${cards.map(([id,t,o,e,s,p])=>`<div class="card ${p?'p0':''}"><div class="id"><b>${esc(id||'bez numeru')}</b><span>${esc(e)} · ${esc(s)}</span></div><div class="ti">${esc(t)}</div><div class="meta">${esc(o)}</div></div>`).join('')}</div><div class="legend" style="padding:0 14px 12px">${esc(sub)}</div></div>`).join('');
+const bd=document.getElementById('board');
+const step=dir=>{const c=bd.querySelector('.col');const w=c?c.getBoundingClientRect().width+12:300;bd.scrollBy({left:dir*w,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
+document.getElementById('kprev').addEventListener('click',()=>step(-1));
+document.getElementById('knext').addEventListener('click',()=>step(1));
+bd.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){step(1);e.preventDefault()}if(e.key==='ArrowLeft'){step(-1);e.preventDefault()}});
+const cp=document.getElementById('copy');
+if(cp)cp.addEventListener('click',async()=>{const out=document.getElementById('copied');try{await navigator.clipboard.writeText('Jak pracujemy: https://generatorkmin.github.io/gamedev-workflow/\n\n'+document.getElementById('prompt').textContent);out.textContent='Skopiowano.'}catch(e){out.textContent='Nie udało się skopiować, zaznacz tekst ręcznie.'}});
 }
 </script>
 </body>
