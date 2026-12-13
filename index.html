@@ -170,9 +170,9 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
   <div class="in">
     <div class="txt">
       <h1>Ostatni Świt do premiery: kto, co i po kolei</h1>
-      <p class="lead" style="color:#dfe3ea">Premiera 23 lutego o 19:00, ostatnia misja odblokowuje się 28 lutego, potem dziewięć dni na finałowy LARP na WK Wiosna 2027. Wszystkie sześć misji da się już przejść, więc do premiery nie dopisujemy gry od zera: sprawdzamy ją na ludziach, pogłębiamy, oprawiamy i wydajemy.</p>
+      <p class="lead" style="color:#dfe3ea">Premiera 23 lutego o 19:00, ostatnia misja odblokowuje się 28 lutego, potem dziewięć dni na finałowy LARP na WK Wiosna 2027. Wszystkie sześć misji da się już przejść, więc do premiery nie dopisujemy gry od zera: przechodzimy ją, pogłębiamy, oprawiamy i wydajemy.</p>
       <ul class="rules">
-        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M10 15.5l3.2 3.2L20 11.5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Antoni jako autor decyduje o fabule, zakresie i odbiorze. Reszta zespołu wykonuje, testuje i pilnuje terminów.</span></li>
+        <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M10 15.5l3.2 3.2L20 11.5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Każdy obszar ma jednego właściciela: fabuła Johny, artworki Antoni z Johnym, Legendy Kmin Marcin i Adrian.</span></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M15 9v7l4 3" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Każda praca to karta z kryterium „Gotowe, gdy". Przypisanie się do karty to rezerwacja, najwyżej dwie w toku na osobę.</span></li>
         <li><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="13" fill="none" stroke="#FCF4CF" stroke-width="1.4"/><circle cx="15" cy="15" r="9.5" fill="none" stroke="#FCF4CF" stroke-width="1" stroke-dasharray="1.5 2.2"/><path d="M11 10h8M11 15h8M11 20h5" fill="none" stroke="#FCF4CF" stroke-width="1.8" stroke-linecap="round"/></svg><span>Etap kończy się warunkiem, nie datą. Gdy warunek nie jest spełniony, proponujemy ciąć zakres, a nie przesuwać premierę.</span></li>
       </ul>
@@ -205,7 +205,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
 
 <section id="stan" class="band">
   <div>
-    <h2><span class="roman">I</span>Gra przechodzi od M1 do M6, brakuje dowodu, że da się w nią grać bez autora</h2>
+    <h2><span class="roman">I</span>Gra przechodzi od M1 do M6, teraz trzeba ją dopracować i wydać</h2>
     <p>Stan repo na 3 grudnia, wersja rev181. Od tego dnia nie było nowych commitów, a tablica zadań stoi na 16 listopada.</p>
     <div class="facts">
       <div><h3>Jest</h3><ul>
@@ -217,8 +217,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
         <li><b>Plecak pokazuje cel</b> bieżącej misji, sprawy mieszkańców mają trwałe skutki.</li>
       </ul></div>
       <div class="miss"><h3>Brakuje</h3><ul>
-        <li><b>Przejścia nowej gry</b> przez kogoś spoza projektu i pomiaru długości (cel 4-6 godzin).</li>
-        <li><b>Testów z 5-8 nowymi graczami</b>, o które prosi audyt z 1 grudnia.</li>
+        <li><b>Pełnego przejścia nowej gry</b> z pomiarem długości (cel 4-6 godzin).</li>
         <li><b>Zatwierdzonego zakresu premiery</b> (D-01) i decyzji o multiplayerze.</li>
         <li><b>CI, ochrony main i wydania</b>, które nie zależy od jednego konta i jednego laptopa.</li>
         <li><b>Licencji i oceny ryzyka prawnego</b> przed publikacją dla szerszego grona.</li>
@@ -234,13 +233,13 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
     <h2><span class="roman">II</span>Kto co robi, a czego nie dotyka</h2>
     <p>Propozycja do potwierdzenia przez każdą osobę. Oznaczenie „?" znaczy, że rola czeka na deklarację.</p>
     <div class="roles">
-      <div class="role"><h3>Antoni<small>autor 1997</small></h3><p>Decyduje o zakresie, fabule i kanonie. Odbiera karty z kolumny „Do akceptacji". Prowadzi swoich agentów przy treści misji, scenach i dialogach. Zatwierdza wersję premierową.</p><p class="no">Nie musi pilnować tablicy, CI, wydań ani organizować testów.</p></div>
-      <div class="role"><h3>Marcin <span class="pill ok">wchodzi</span><small>prowadzący</small></h3><p>Tablica i kolejność prac, status tygodnia, testy z graczami (rekrutacja, protokół, raport). Interfejs w szacie „papier Henryka": pierwsze minuty gry, ekran końca misji. Równolegle Legendy Kmin.</p><p class="no">Nie zmienia fabuły ani zakresu bez decyzji Antoniego.</p></div>
-      <div class="role"><h3>Karol <span class="pill q">?</span><small>infrastruktura</small></h3><p>CI i ochrona main, testy E2E w przeglądarce, wydanie z GitHub Actions, szybsze wczytywanie, próba wydania i plan wycofania.</p><p class="no">Nie dotyka treści misji ani tekstów.</p></div>
-      <div class="role"><h3>Julian <span class="pill q">?</span><small>przebiegi i treść</small></h3><p>Pełne przejścia kampanii z pomiarem czasu, zgłoszenia błędów, sprawy mieszkańców według planu rozbudowy.</p><p class="no">Tylko jeśli rezygnuje z grania w premierę: ta rola zna całą fabułę.</p></div>
-      <div class="role"><h3>Adrian <span class="pill ok">potwierdzone</span><small>LARP, konsultacje</small></h3><p>Nie ma dostępu do repo 1997. Gra w premierę jak inni. Od 28 lutego wieczorem dostaje pakiet przekazania i w dziewięć dni przygotowuje finał na WK Wiosna 2027.</p><p class="no">Nie testuje 1997 przed premierą.</p></div>
-      <div class="role"><h3>Testerzy <span class="pill q">5-8 osób</span><small>spoza zespołu</small></h3><p>Dwie rundy: po świętach i na początku lutego. Grają bez podpowiedzi, obserwator zapisuje, gdzie utknęli, potem krótka ankieta.</p><p class="no">Najlepiej osoby, które i tak nie zagrają w premierę jako nowe.</p></div>
-      <div class="role"><h3>Agenci AI<small>wykonawcy</small></h3><p>Codex przy Antonim, Claude przy Marcinie, inne według uznania. Pracują tylko na kartach, commit kończy się linią „Wykonawca:".</p><p class="no">Nie rozstrzygają pytań projektowych: zakładają decyzję i czekają.</p></div>
+      <div class="role"><h3>Johny<small>fabuła</small></h3><p>Kanon, scenariusz i dialogi misji, decyzje fabularne, narracja pierwszych minut gry, sprawy mieszkańców. Przygotowuje pakiet przekazania dla Adriana na LARP.</p><p class="no">Nie dotyka infrastruktury ani Legend Kmin.</p></div>
+      <div class="role"><h3>Antoni<small>artworki, właściciel repo</small></h3><p>Artworki razem z Johnym: sceny, postacie, ekran końca misji, oprawa, wymiana starszych grafik. Właściciel repo 1997: odbiera karty z kolumny „Do akceptacji" i zatwierdza wersję premierową.</p><p class="no">Fabułę rozstrzyga Johny.</p></div>
+      <div class="role"><h3>Marcin <span class="pill ok">wchodzi</span><small>Legendy Kmin, prowadzenie</small></h3><p>Dostosowanie Legend Kmin do designu Biskupa. Do tego tablica, kolejność prac i status dla grupy.</p><p class="no">Nie zmienia fabuły ani grafik 1997.</p></div>
+      <div class="role"><h3>Adrian <span class="pill ok">potwierdzone</span><small>wyceny kart, LARP</small></h3><p>Kalkulator wycen kart Legend Kmin. Nie ma dostępu do repo 1997 i gra w premierę jak inni. Od 28 lutego wieczorem dostaje pakiet przekazania i w dziewięć dni przygotowuje finał na WK Wiosna 2027.</p><p class="no">Nie widzi repo 1997 przed premierą.</p></div>
+      <div class="role"><h3>Karol<small>konsultacja workflow</small></h3><p>Komentuje i akceptuje ten dokument: sposób pracy, foldery, zasady dla agentów.</p><p class="no">Bez zadań produkcyjnych.</p></div>
+      <div class="role"><h3>Agenci AI<small>wykonawcy</small></h3><p>Codex, Claude, Antigravity, według uznania właściciela obszaru. Pracują tylko na kartach, commit kończy się linią „Wykonawca:".</p><p class="no">Nie rozstrzygają pytań projektowych: zakładają decyzję i czekają.</p></div>
+      <div class="role"><h3 style="color:var(--accent)">Bez właściciela<small>do obsadzenia</small></h3><p>CI i ochrona main, wydanie z GitHub Actions, testy E2E, szybsze wczytywanie, licencje, pełne przejście nowej gry z pomiarem czasu, próba wydania. Bez tych kart premiera zależy od jednego laptopa i ręcznego wydania.</p><p class="no">Agenci mogą je zrobić, ale ktoś musi je prowadzić i odbierać.</p></div>
     </div>
   </div>
 </section>
@@ -252,26 +251,26 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
     <div class="tl" id="tl"></div>
     <div class="stages">
       <div class="stage"><h3>0. Porządek<small>14-20 grudnia</small></h3>
-        <ul><li>Antoni zatwierdza zakres premiery i te etapy (D-01).</li><li>Decyzja o multiplayerze: hub, Legendy Kmin albo po premierze (D-10).</li><li>Tablica odpowiada stanowi repo, zmergowane karty zamknięte.</li><li>CI na każdym PR i ochrona main.</li><li>Skład, role i dostępy, bez osób grających w premierę.</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>D-01 jest zamknięte i każdy wie, co bierze w etapie 1.<div class="who">Antoni, Marcin, Karol</div></div></div>
-      <div class="stage"><h3>1. Przejście i pierwsze testy<small>21 grudnia - 10 stycznia</small></h3>
-        <ul><li>Pełne przejście nowej gry M1-M6 z pomiarem czasu każdej misji.</li><li>Runda testów z 5-8 osobami według protokołu z audytu, raport blokad.</li><li>Testy E2E najważniejszych ścieżek w przeglądarce.</li><li>Wydanie wersji testowej z GitHub Actions na hostingu, który obsługuje media (HTTP Range).</li><li>Pierwsze wczytanie gry poniżej 3 sekund.</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>jest lista blokad z testów, zmierzony czas gry i wydanie bez ręcznych kroków.<div class="who">Marcin, Julian, Karol</div></div></div>
+        <ul><li>Antoni i Johny zatwierdzają zakres premiery i te etapy (D-01).</li><li>Decyzja o multiplayerze: hub, Legendy Kmin albo po premierze (D-10).</li><li>Tablica odpowiada stanowi repo, zmergowane karty zamknięte.</li><li>CI na każdym PR i ochrona main.</li><li>Role i dostępy, bez osób grających w premierę. Karol komentuje workflow.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>D-01 jest zamknięte i każdy wie, co bierze w etapie 1.<div class="who">Antoni, Johny, Marcin, Karol</div></div></div>
+      <div class="stage"><h3>1. Przejście i fundament<small>21 grudnia - 10 stycznia</small></h3>
+        <ul><li>Pełne przejście nowej gry M1-M6 z pomiarem czasu każdej misji.</li><li>Legendy Kmin: plan dostosowania do designu Biskupa i pierwsza wersja kalkulatora wycen kart.</li><li>Testy E2E najważniejszych ścieżek w przeglądarce.</li><li>Wydanie wersji testowej z GitHub Actions na hostingu, który obsługuje media (HTTP Range).</li><li>Pierwsze wczytanie gry poniżej 3 sekund.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>jest lista blokad z pełnego przejścia, zmierzony czas gry i wydanie bez ręcznych kroków.<div class="who">Johny, Antoni, Marcin, Adrian; infrastruktura bez właściciela</div></div></div>
       <div class="stage"><h3>2. Pogłębienie według testów<small>11-31 stycznia</small></h3>
-        <ul><li>Najpierw blokady i niezrozumienia z pierwszej rundy.</li><li>Pierwsze minuty gry i ekran końca misji.</li><li>Pogłębienie misji tam, gdzie testy pokazały pustkę, jedna karta na misję.</li><li>Sprawy mieszkańców, walka, gospodarka: tylko w zakresie, którego wymagają testy.</li><li>Dziennik nie zdradza przyszłych misji (D-02).</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>Antoni odebrał wszystkie sześć misji na nowym zapisie. Jeśli do 31.01 się nie da, jawna decyzja o cięciu zakresu.<div class="who">Antoni z agentami, Marcin, Julian</div></div></div>
-      <div class="stage"><h3>3. Oprawa i druga runda<small>1-15 lutego</small></h3>
-        <ul><li>Głosy kluczowych kwestii, dźwięk otoczenia, animatik między misjami, w limicie 25 USD.</li><li>Wymiana starszych grafik i głosów z porzuconego wariantu fabuły.</li><li>Licencje (THIRD-PARTY.md) i decyzja o ryzyku prawnym (D-03).</li><li>Druga runda testów: cała kampania z zegarem premierowym.</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>nie ma znanych blokerów, licencje są zamknięte, a od 1.02 nie weszła żadna nowa mechanika.<div class="who">Antoni, Marcin, testerzy</div></div></div>
+        <ul><li>Najpierw blokady i niejasności z pełnego przejścia.</li><li>Pierwsze minuty gry i ekran końca misji.</li><li>Pogłębienie misji tam, gdzie przejście pokazało pustkę, jedna karta na misję.</li><li>Sprawy mieszkańców, walka, gospodarka: tylko w potrzebnym zakresie.</li><li>Legendy Kmin w szacie Biskupa i z nowymi wycenami kart, gotowe na premierę, jeśli D-10 wybierze je jako multiplayer.</li><li>Dziennik nie zdradza przyszłych misji (D-02).</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>Antoni odebrał wszystkie sześć misji na nowym zapisie. Jeśli do 31.01 się nie da, jawna decyzja o cięciu zakresu.<div class="who">Johny i Antoni z agentami, Marcin, Adrian</div></div></div>
+      <div class="stage"><h3>3. Oprawa i przebieg z zegarem<small>1-15 lutego</small></h3>
+        <ul><li>Głosy kluczowych kwestii, dźwięk otoczenia, animatik między misjami, w limicie 25 USD.</li><li>Wymiana starszych grafik i głosów z porzuconego wariantu fabuły.</li><li>Licencje (THIRD-PARTY.md) i decyzja o ryzyku prawnym (D-03).</li><li>Pełny przebieg kampanii z zegarem premierowym.</li></ul>
+        <div class="exit"><b>Etap się kończy, gdy</b>nie ma znanych blokerów, licencje są zamknięte, a od 1.02 nie weszła żadna nowa mechanika.<div class="who">Antoni, Johny</div></div></div>
       <div class="stage"><h3>4. Zamrożenie<small>16-22 lutego</small></h3>
         <ul><li>Próba wydania z czystego checkoutu na docelowym hostingu.</li><li>Test zegara: sześć odblokowań o 19:00 na przestawionej dacie.</li><li>Kopia zapasowa i sposób wycofania wadliwego wydania.</li><li>Tylko poprawki blokerów, każda przez PR i CI.</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>Antoni zatwierdza wersję premierową.<div class="who">Karol, Antoni</div></div></div>
+        <div class="exit"><b>Etap się kończy, gdy</b>Antoni zatwierdza wersję premierową.<div class="who">Antoni, właściciel wydań do obsadzenia</div></div></div>
       <div class="stage"><h3>5. Premiera i dyżur<small>23-28 lutego</small></h3>
         <ul><li>Codziennie o 19:00 odblokowuje się kolejna misja.</li><li>Dyżur na zmianę: kto naprawia, kto wydaje poprawkę, kto odpowiada graczom.</li><li>Zgłoszenia graczy przez jeden formularz albo szablon błędu.</li></ul>
         <div class="exit"><b>Etap się kończy, gdy</b>ścieżka online zamyka się 28 lutego.<div class="who">wszyscy z zespołu 1997</div></div></div>
       <div class="stage"><h3>6. Przekazanie do LARP<small>28 lutego - 9 marca</small></h3>
         <ul><li>28.02 wieczorem Adrian dostaje pakiet: zakończenie, otwarte wątki, co odkryli gracze.</li><li>Zapisy gry są lokalne w przeglądarkach graczy, więc to, co odkryli, trzeba zebrać osobno (decyzja D-12 jeszcze w etapie 1).</li></ul>
-        <div class="exit"><b>Etap się kończy, gdy</b>Adrian potwierdza odbiór materiału.<div class="who">Antoni, Adrian</div></div></div>
+        <div class="exit"><b>Etap się kończy, gdy</b>Adrian potwierdza odbiór materiału.<div class="who">Johny, Adrian</div></div></div>
     </div>
   </div>
 </section>
@@ -282,7 +281,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
     <p>Ułożony z tablicy w repo, planu rozbudowy z 1 grudnia i audytu. Numery T- i D- do T-032 i D-09 pochodzą z tablicy, wyższe są nowe. Tytuły są celowo techniczne, bez fabuły, bo ta strona jest publiczna. Po decyzjach z etapu 0 karty przechodzą do repo jako issues albo do TABLICA.md.</p>
     <div class="ctl"><button type="button" id="kprev" aria-label="Poprzednia kolumna">&#8592;</button><button type="button" id="knext" aria-label="Następna kolumna">&#8594;</button></div>
     <div class="board" id="board" tabindex="0" aria-label="Kanban, przewijany w bok"></div>
-    <p class="legend">E0-E6 to etap z sekcji III, S, M i L to rozmiar, czerwony numer to priorytet P0 (blokuje premierę).</p>
+    <p class="legend">E0-E6 to etap z sekcji III, S, M i L to rozmiar, czerwony numer to priorytet P0 (blokuje premierę), „?" to karta bez właściciela. T-048 i T-049 dotyczą repo legendy-kmin.</p>
   </div>
 </section>
 
@@ -302,7 +301,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
 git clone https://github.com/GeneratorKmin/1997.git</pre>
         <span class="small">Adresy zadziałają po założeniu repo w organizacji (decyzja D-11). Do tego czasu 1997 jest w repo Antoniego.</span></li>
       <li><b>Pierwsza wiadomość do agenta</b><span>Wklej link do tej strony i prompt startowy z sekcji VII. Agent czyta zasady, notatki z 01_INBOX i otwarte decyzje.</span></li>
-      <li><b>Zapytaj, co jest do zrobienia</b><span>Na przykład: „Pokaż karty do wzięcia w etapie 1 dla roli infrastruktura, bez przypisanego właściciela". Wybierasz jedną, przypisujesz się (to rezerwacja) i dopiero wtedy agent zaczyna.</span></li>
+      <li><b>Zapytaj, co jest do zrobienia</b><span>Na przykład: „Pokaż karty do wzięcia w etapie 1 w moim obszarze albo bez właściciela". Wybierasz jedną, przypisujesz się (to rezerwacja) i dopiero wtedy agent zaczyna.</span></li>
       <li><b>Pracuj na karcie</b><span>Agent tworzy gałąź, robi zmianę, uruchamia testy (<code>npm test</code> w 1997) i otwiera pull request z „Closes" i numerem karty. Pytanie o fabułę albo zakres zamienia w decyzję, zamiast zgadywać.</span></li>
       <li><b>Zamknij sesję</b><span>Notatka w 01_INBOX/&lt;Ty&gt;/ według wzoru A-D, a na grupę jedna linijka z nazwą notatki. Review i merge robi właściciel obszaru, nie Ty.</span></li>
     </ol>
@@ -376,9 +375,8 @@ git clone https://github.com/GeneratorKmin/1997.git</pre>
 │                       kod, bez zmian
 ├── 01_INBOX/           notatka po każdej sesji
 │   ├── antoni/   2026-12-20_m3-dialogi.md
-│   ├── marcin/   2026-12-21_testy-runda1.md
-│   ├── karol/
-│   └── julian/
+│   ├── marcin/   2026-12-21_tablica.md
+│   └── johny/
 ├── 02_DECYZJE/         D-01_zakres.md ...
 │                       jeden plik na decyzję,
 │                       tylko dopisywanie
@@ -415,7 +413,7 @@ Drive: GK Gamedev/
       <li><b>Czytasz</b><span>00_START, nowe notatki w 01_INBOX od Twojej ostatniej, swoje karty i decyzje, na które czekasz.</span></li>
       <li><b>Pracujesz</b><span>Na karcie, na swojej gałęzi, tylko w plikach zarezerwowanych w karcie.</span></li>
       <li><b>Zostawiasz ślad</b><span>PR z „Closes", raport w 03_ODBIORY, dopisek w 02_DECYZJE, jeśli coś rozstrzygnięto.</span></li>
-      <li><b>Notatka i sygnał</b><span>Jedna notatka w 01_INBOX/&lt;Ty&gt;/, a na grupę jedna linijka: „Nowa notatka: 2026-12-21_testy-runda1".</span></li>
+      <li><b>Notatka i sygnał</b><span>Jedna notatka w 01_INBOX/&lt;Ty&gt;/, a na grupę jedna linijka: „Nowa notatka: 2026-12-21_przejscie-m1-m6".</span></li>
     </ol>
     <h3 style="margin-top:30px">Prompt na start sesji, ten sam dla każdego agenta</h3>
     <div class="ctl" style="margin-top:6px"><button type="button" id="copy">Kopiuj prompt</button><span id="copied" class="legend" aria-live="polite" style="align-self:center"></span></div>
@@ -511,7 +509,7 @@ C konflikty, D prośby.</pre>
     <ol class="steps">
       <li><b>Pytanie zamiast zgadywania</b><span>Agent zakłada issue „Decyzja": opcje, skutki każdej, rekomendacja, kto decyduje.</span></li>
       <li><b>Zadanie czeka</b><span>Jego zadanie dostaje etykietę „zablokowane", a agent bierze inne. Nikt nie stoi.</span></li>
-      <li><b>Autor decyduje</b><span>Autor gry odpowiada komentarzem, np. „B". Konsultanci, jak Adrian przy kartach, doradzają w tym samym wątku.</span></li>
+      <li><b>Właściciel decyduje</b><span>Właściciel obszaru odpowiada komentarzem, np. „B": fabuła Johny, artworki i repo Antoni, Legendy Kmin Marcin. Inni doradzają w tym samym wątku.</span></li>
       <li><b>Decyzja obowiązuje</b><span>Trafia do dokumentacji gry, zadanie wraca do „Do wzięcia". Status tygodnia pokazuje decyzje, które czekają.</span></li>
     </ol>
   </div>
@@ -532,14 +530,15 @@ C konflikty, D prośby.</pre>
 <section id="teraz" class="band">
   <div>
     <h2><span class="roman">XI</span>Co jest potrzebne teraz, do środy 16 grudnia</h2>
-    <p>Bez tych odpowiedzi etap 0 nie ruszy, a każdy tydzień zwłoki zjada czas na testy z ludźmi.</p>
+    <p>Bez tych odpowiedzi etap 0 nie ruszy, a każdy tydzień zwłoki zjada czas na dopracowanie gry.</p>
     <div class="asks">
-      <div class="ask"><h3>Każdy z Was</h3><ul><li>Wchodzę albo nie wchodzę. Oba są w porządku.</li><li>Ile godzin tygodniowo realnie do końca lutego i którą rolę z sekcji II bierzesz.</li><li>Login na GitHubie i czy grasz w premierę 1997. Kto gra, ten nie dostaje repo 1997 i nie testuje przed premierą.</li></ul></div>
-      <div class="ask"><h3>Antoni</h3><ul><li>D-01: czy etapy z sekcji III zastępują kamienie milowe z tablicy.</li><li>D-10: multiplayer na premierę, Legendy Kmin czy po premierze.</li><li>D-11: repo w GeneratorKmin czy u Ciebie, karty jako issues czy w TABLICA.md, CI i wymóg PR do main.</li><li>Zamknięcie kart T-029 do T-032, które od 3.12 czekają w „Do akceptacji".</li><li>Który dokument jest obowiązującym kanonem dla wykonawców.</li></ul></div>
-      <div class="ask"><h3>Karol</h3><ul><li>Czy bierzesz infrastrukturę: CI, wydanie z GitHub Actions, testy E2E, szybsze wczytywanie, próbę wydania.</li></ul></div>
-      <div class="ask"><h3>Julian</h3><ul><li>Czy wchodzisz do produkcji 1997 (przebiegi, błędy, sprawy mieszkańców) i czy rezygnujesz z grania w premierę.</li></ul></div>
+      <div class="ask"><h3>Każdy z Was</h3><ul><li>Potwierdzenie swojej roli z sekcji II i realny czas tygodniowo do końca lutego.</li><li>Login na GitHubie i czy grasz w premierę 1997. Kto gra, ten nie dostaje repo 1997.</li><li>Czy ktoś bierze karty bez właściciela: CI, wydania, testy E2E, licencje, próba wydania.</li></ul></div>
+      <div class="ask"><h3>Johny</h3><ul><li>Który dokument jest obowiązującym kanonem dla wykonawców (T-034).</li><li>Przegląd otwartych decyzji fabularnych D-04, D-07, D-08 (D-13).</li></ul></div>
+      <div class="ask"><h3>Antoni</h3><ul><li>D-01: czy etapy z sekcji III zastępują kamienie milowe z tablicy.</li><li>D-10: multiplayer na premierę, Legendy Kmin czy po premierze.</li><li>D-11: repo w GeneratorKmin czy u Ciebie, karty jako issues czy w TABLICA.md, CI i wymóg PR do main.</li><li>Zamknięcie kart T-029 do T-032, które od 3.12 czekają w „Do akceptacji".</li></ul></div>
+      <div class="ask"><h3>Karol</h3><ul><li>Komentarz albo akceptacja tego dokumentu: workflow, foldery, zasady dla agentów.</li></ul></div>
+      <div class="ask"><h3>Adrian</h3><ul><li>Co ma liczyć kalkulator wycen kart i od czego startuje: w repo legendy-kmin jest już model wyceny i zakładka „Mechanika i wycena".</li></ul></div>
       <div class="ask"><h3>Właściciel GeneratorKmin</h3><ul><li>Domyślny dostęp członków ustawiony na „brak".</li><li>Zespoły gamedev i gamedev-1997, zaproszenia dla nowych osób, albo rola admina dla Marcina.</li></ul></div>
-      <div class="ask"><h3>Marcin</h3><ul><li>Uaktualnia tablicę 1997 (T-033) i zakłada nowe karty z sekcji IV po decyzjach Antoniego.</li><li>Zbiera 5-8 testerów spoza grających na rundę po świętach.</li><li>Wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
+      <div class="ask"><h3>Marcin</h3><ul><li>Uaktualnia tablicę 1997 (T-033) i zakłada nowe karty po decyzjach Antoniego.</li><li>Plan dostosowania Legend Kmin do designu Biskupa (T-048).</li><li>Wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
     </div>
   </div>
 </section>
@@ -573,9 +572,9 @@ const start=D(2026,12,14),end=D(2027,3,10),span=(end-start)/864e5;
 const pos=d=>((d-start)/864e5/span*100).toFixed(2);
 const items=[
  ['0. Porządek','14-20.12',[D(2026,12,14),D(2026,12,20)],'k'],
- ['1. Przejście i testy','21.12-10.01',[D(2026,12,21),D(2027,1,10)],''],
+ ['1. Przejście i fundament','21.12-10.01',[D(2026,12,21),D(2027,1,10)],''],
  ['2. Pogłębienie','11-31.01',[D(2027,1,11),D(2027,1,31)],''],
- ['3. Oprawa, 2. runda','1-15.02',[D(2027,2,1),D(2027,2,15)],''],
+ ['3. Oprawa','1-15.02',[D(2027,2,1),D(2027,2,15)],''],
  ['4. Zamrożenie','16-22.02',[D(2027,2,16),D(2027,2,22)],'k'],
  ['5. Premiera','23.02, 19:00',[D(2027,2,23),D(2027,2,28)],'w'],
  ['6. Przekazanie LARP','do 9.03',[D(2027,2,28),D(2027,3,9)],'w']];
@@ -584,38 +583,39 @@ const ticks=[[D(2026,12,14),'14.12'],[D(2027,1,1),'1.01'],[D(2027,2,1),'1.02'],[
 document.getElementById('tl').innerHTML=tl+`<div class="axis"><div></div><div class="ticks">${ticks.map(([d,l])=>`<span style="left:${pos(d)}%">${l}</span>`).join('')}</div></div>`;
 
 const K=[
- ['Do decyzji','dec','Antoni rozstrzyga, reszta czeka albo bierze inne karty',[
-  ['D-01','Zakres premiery i etapy zamiast starych kamieni','Antoni','E0','S',1],
+ ['Do decyzji','dec','rozstrzyga właściciel obszaru, reszta bierze inne karty',[
+  ['D-01','Zakres premiery i etapy zamiast starych kamieni','Antoni + Johny','E0','S',1],
   ['D-10','Multiplayer na premierę: hub, Legendy Kmin czy później','Antoni + Marcin','E0','S',1],
-  ['D-11','Model pracy: repo w GeneratorKmin, karty jako issues, CI','Antoni','E0','S',1],
-  ['D-12','Co zbieramy od graczy na potrzeby LARP-a','Antoni + Adrian','E1','S',0],
-  ['D-02','Dziennik bez tytułów przyszłych misji','Antoni','E2','S',0],
-  ['D-13','Przegląd D-04, D-07, D-08: co nadal blokuje','Antoni','E1','S',0],
-  ['D-03','Ryzyko prawne: wizerunki realnych osób','Antoni','E3','S',1]]],
+  ['D-11','Model pracy: repo w GeneratorKmin, karty jako issues, CI','Antoni, komentuje Karol','E0','S',1],
+  ['D-12','Co zbieramy od graczy na potrzeby LARP-a','Johny + Adrian','E1','S',0],
+  ['D-02','Dziennik bez tytułów przyszłych misji','Johny','E2','S',0],
+  ['D-13','Przegląd D-04, D-07, D-08: co nadal blokuje','Johny','E1','S',0],
+  ['D-03','Ryzyko prawne: wizerunki realnych osób','Antoni + Johny','E3','S',1]]],
  ['Do wzięcia','','w kolejności etapów',[
   ['T-033','Uaktualnić tablicę, zamknąć zmergowane karty','Marcin','E0','S',1],
-  ['T-003','CI na każdym PR i ochrona main','Karol?','E0','S',1],
-  ['T-034','Wskazać jedno obowiązujące źródło kanonu','Antoni','E0','S',0],
+  ['T-003','CI na każdym PR i ochrona main','?','E0','S',1],
+  ['T-034','Wskazać jedno obowiązujące źródło kanonu','Johny','E0','S',0],
   ['T-046','Układ folderów 00-99 i 00_START.md','Marcin','E0','S',0],
-  ['T-035','Pełne przejście nowej gry M1-M6 z pomiarem czasu','Julian?','E1','M',1],
-  ['T-036','Runda testów z 5-8 nowymi graczami','Marcin','E1','M',1],
-  ['T-037','Wydanie z GitHub Actions, hosting z HTTP Range','Karol?','E1','M',1],
-  ['T-008','Testy E2E najważniejszych ścieżek','Karol?','E1','M',0],
-  ['T-014','Pierwsze wczytanie poniżej 3 sekund','Karol?','E1','M',0],
-  ['T-038','Poprawki blokad z pierwszej rundy testów','Antoni + agenci','E2','L',1],
-  ['T-017','Pierwsze minuty gry','Marcin','E2','M',0],
-  ['T-007','Ekran końca misji','Marcin','E2','M',0],
-  ['T-039','Pogłębienie misji według testów, karta na misję','Antoni + agenci','E2','L',0],
-  ['T-015','Sprawy mieszkańców do ośmiu','Julian?','E2','L',0],
+  ['T-035','Pełne przejście nowej gry M1-M6 z pomiarem czasu','?','E1','M',1],
+  ['T-048','Legendy Kmin w szacie Biskupa','Marcin','E1-E2','L',0],
+  ['T-049','Kalkulator wycen kart Legend Kmin','Adrian','E1-E2','M',0],
+  ['T-037','Wydanie z GitHub Actions, hosting z HTTP Range','?','E1','M',1],
+  ['T-008','Testy E2E najważniejszych ścieżek','?','E1','M',0],
+  ['T-014','Pierwsze wczytanie poniżej 3 sekund','?','E1','M',0],
+  ['T-038','Poprawki blokad z pełnego przejścia','Johny + Antoni + agenci','E2','L',1],
+  ['T-017','Pierwsze minuty gry','Johny + Antoni','E2','M',0],
+  ['T-007','Ekran końca misji','Antoni + Johny','E2','M',0],
+  ['T-039','Pogłębienie misji, karta na misję','Johny + agenci','E2','L',0],
+  ['T-015','Sprawy mieszkańców do ośmiu','Johny','E2','L',0],
   ['T-040','Walka w minimalnym zakresie','?','E2','M',0],
   ['T-004','Rejestr przedmiotów i gospodarka','?','E2','L',0],
-  ['T-041','Oprawa: głosy, dźwięk otoczenia, animatik','Antoni + ?','E3','L',0],
-  ['T-013','Wymiana grafik i głosów z porzuconego wariantu','?','E3','M',0],
+  ['T-041','Oprawa: głosy, dźwięk otoczenia, animatik','Antoni + Johny','E3','L',0],
+  ['T-013','Wymiana grafik i głosów z porzuconego wariantu','Antoni','E3','M',0],
   ['T-018','Licencje i THIRD-PARTY.md','?','E3','M',1],
-  ['T-042','Druga runda testów z zegarem premierowym','Marcin','E3','M',1],
-  ['T-043','Próba wydania, test zegara, kopia i wycofanie','Karol?','E4','M',1],
+  ['T-042','Pełny przebieg kampanii z zegarem premierowym','?','E3','M',1],
+  ['T-043','Próba wydania, test zegara, kopia i wycofanie','?','E4','M',1],
   ['T-044','Dyżur premierowy 23-28.02','zespół 1997','E5','S',1],
-  ['T-045','Pakiet przekazania do LARP','Antoni','E6','S',1]]],
+  ['T-045','Pakiet przekazania do LARP','Johny','E6','S',1]]],
  ['W toku','','limit: dwie karty na osobę',[]],
  ['Do akceptacji','','zmergowane, Antoni zamyka',[
   ['T-029','README i instrukcja testowania','Codex','3.12','S',0],
@@ -630,7 +630,7 @@ const K=[
   ['','Cel misji w plecaku, oczekiwanie na premiery','Codex','2.12','M',0]]],
  ['Wstrzymane','','czekają na D-10',[
   ['T-019','Konta graczy w multiplayerze','?','po D-10','M',0],
-  ['T-025','Zasady pojedynków','Antoni','po D-10','M',0],
+  ['T-025','Zasady pojedynków','?','po D-10','M',0],
   ['T-047','Silnik pojedynków na serwerze (dawne drugie T-026)','?','po D-10','L',0],
   ['T-027','Ekran pojedynku','?','po D-10','M',0],
   ['T-028','Wyzwania i ranking','?','po D-10','M',0],
