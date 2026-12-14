@@ -206,10 +206,10 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
 <section id="stan" class="band">
   <div>
     <h2><span class="roman">I</span>Gra przechodzi od M1 do M6, teraz trzeba ją dopracować i wydać</h2>
-    <p>Stan repo na 3 grudnia, wersja rev181. Od tego dnia nie było nowych commitów, a tablica zadań stoi na 16 listopada.</p>
+    <p>Stan na 14 grudnia. Repo jest już w organizacji GeneratorKmin. Od 13 grudnia Antoni z Codexem przebudował część misji, tras i rozmów (karty T-033 do T-038 czekają na odbiór), a CI jest w drodze. Nagłówek tablicy zadań wciąż pokazuje 16 listopada.</p>
     <div class="facts">
       <div><h3>Jest</h3><ul>
-        <li><b>Wersja testowa rev181</b> pod publicznym linkiem dla znajomych.</li>
+        <li><b>Repo w GeneratorKmin</b> od 14 grudnia, dostęp tylko dla zespołu 1997.</li><li><b>Wersja testowa rev181</b> pod publicznym linkiem, a w repo nowsze zmiany z 13-14 grudnia.</li>
         <li><b>Główny wątek M1-M6</b> przechodzi od początku do końca (odbiór rev180).</li>
         <li><b>551 testów</b> automatycznych i walidatory przechodzą lokalnie.</li>
         <li><b>Przejścia na 63 scenach</b>, 134 trasy odebrane w przeglądarce.</li>
@@ -219,7 +219,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
       <div class="miss"><h3>Brakuje</h3><ul>
         <li><b>Pełnego przejścia nowej gry</b> z pomiarem długości (cel 4-6 godzin).</li>
         <li><b>Zatwierdzonego zakresu premiery</b> (D-01).</li><li><b>Wspólnego multiplayera</b>: Legendy Kmin są dziś artefaktem claude.ai, a hub 1997 prototypem.</li>
-        <li><b>CI, ochrony main i wydania</b>, które nie zależy od jednego konta i jednego laptopa.</li>
+        <li><b>Ochrony main i automatycznego wydania</b>, które nie zależy od jednego konta i laptopa. CI jest w szkicu PR #8.</li>
         <li><b>Licencji i oceny ryzyka prawnego</b> przed publikacją dla szerszego grona.</li>
         <li><b>Pakietów C-G planu rozbudowy</b>: walka, gospodarka, sprawy, pogłębienie misji, oprawa.</li>
       </ul></div>
@@ -252,7 +252,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
     <div class="tl" id="tl"></div>
     <div class="stages">
       <div class="stage"><h3>0. Porządek<small>14-20 grudnia</small></h3>
-        <ul><li>Antoni i Johny zatwierdzają zakres premiery i te etapy (D-01).</li><li>Hosting plików gier (D-15). Multiplayer rozstrzygnięty: wspólna platforma Legend Kmin na Supabase.</li><li>Projekt Supabase założony, schemat bazy uzgodniony.</li><li>Tablica odpowiada stanowi repo, zmergowane karty zamknięte.</li><li>CI na każdym PR i ochrona main.</li><li>Role i dostępy, bez osób grających w premierę. Karol komentuje workflow.</li></ul>
+        <ul><li>Antoni i Johny zatwierdzają zakres premiery i te etapy (D-01).</li><li>Hosting plików gier (D-15). Multiplayer rozstrzygnięty: wspólna platforma Legend Kmin na Supabase.</li><li>Projekt Supabase założony, schemat bazy uzgodniony.</li><li>Tablica odpowiada stanowi repo, zmergowane karty zamknięte.</li><li>Repo 1997 w GeneratorKmin (zrobione 14.12).</li><li>CI na każdym PR (Antoni, PR #8). Ochrona main jako umowa: w prywatnym repo na darmowym planie GitHub jej nie wymusi.</li><li>Role i dostępy, bez osób grających w premierę. Karol komentuje workflow.</li></ul>
         <div class="exit"><b>Etap się kończy, gdy</b>D-01 jest zamknięte i każdy wie, co bierze w etapie 1.<div class="who">Antoni, Johny, Marcin, Karol</div></div></div>
       <div class="stage"><h3>1. Przejście i fundament<small>21 grudnia - 10 stycznia</small></h3>
         <ul><li>Pełne przejście nowej gry M1-M6 z pomiarem czasu każdej misji.</li><li>Platforma: konto GK, silnik Legend jako wspólny pakiet, prywatny magazyn grafik z osobami.</li><li>Legendy Kmin: plan dostosowania do designu Biskupa i pierwsza wersja kalkulatora wycen kart.</li><li>Testy E2E najważniejszych ścieżek w przeglądarce.</li><li>Wydanie wersji testowej z GitHub Actions na hostingu, który obsługuje media (HTTP Range).</li><li>Pierwsze wczytanie gry poniżej 3 sekund.</li></ul>
@@ -279,10 +279,10 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
 <section id="kanban" class="band cream">
   <div>
     <h2><span class="roman">IV</span>Kanban wstępny 1997</h2>
-    <p>Ułożony z tablicy w repo, planu rozbudowy z 1 grudnia i audytu. Numery T- i D- do T-032 i D-09 pochodzą z tablicy, wyższe są nowe. Tytuły są celowo techniczne, bez fabuły, bo ta strona jest publiczna. Po decyzjach z etapu 0 karty przechodzą do repo jako issues albo do TABLICA.md.</p>
+    <p>Ułożony z tablicy w repo, planu rozbudowy z 1 grudnia i audytu. Numery do T-038 i D-09 pochodzą z tablicy w repo, propozycje zaczynają się od T-050 i D-10. Tytuły są celowo techniczne, bez fabuły, bo ta strona jest publiczna. Po decyzjach z etapu 0 karty przechodzą do repo jako issues albo do TABLICA.md.</p>
     <div class="ctl"><button type="button" id="kprev" aria-label="Poprzednia kolumna">&#8592;</button><button type="button" id="knext" aria-label="Następna kolumna">&#8594;</button></div>
     <div class="board" id="board" tabindex="0" aria-label="Kanban, przewijany w bok"></div>
-    <p class="legend">E0-E6 to etap z sekcji III, S, M i L to rozmiar, czerwony numer to priorytet P0 (blokuje premierę), „?" to karta bez właściciela. T-048 i T-049 dotyczą repo legendy-kmin, karty P- nowego repo gk-multiplayer.</p>
+    <p class="legend">E0-E6 to etap z sekcji III, S, M i L to rozmiar, czerwony numer to priorytet P0 (blokuje premierę), „?" to karta bez właściciela. T-064 i T-065 dotyczą repo legendy-kmin, karty P- nowego repo gk-multiplayer.</p>
   </div>
 </section>
 
@@ -372,7 +372,7 @@ code{font:0.92em Consolas,"Cascadia Mono",Menlo,monospace;background:var(--box);
         </div>
 <pre class="tree" id="clone">git clone https://github.com/GeneratorKmin/gamedev.git
 git clone https://github.com/GeneratorKmin/1997.git</pre>
-        <span class="small">Adresy zadziałają po założeniu repo w organizacji (decyzja D-11). Do tego czasu 1997 jest w repo Antoniego.</span></li>
+        <span class="small">Repo 1997 jest w organizacji od 14 grudnia. Repo gamedev powstanie po potwierdzeniu planu.</span></li>
       <li><b>Pierwsza wiadomość do agenta</b><span>Wklej link do tej strony i prompt startowy z sekcji VIII. Agent czyta zasady, notatki z 01_INBOX i otwarte decyzje.</span></li>
       <li><b>Zapytaj, co jest do zrobienia</b><span>Na przykład: „Pokaż karty do wzięcia w etapie 1 w moim obszarze albo bez właściciela". Wybierasz jedną, przypisujesz się (to rezerwacja) i dopiero wtedy agent zaczyna.</span></li>
       <li><b>Pracuj na karcie</b><span>Agent tworzy gałąź, robi zmianę, uruchamia testy (<code>npm test</code> w 1997) i otwiera pull request z „Closes" i numerem karty. Pytanie o fabułę albo zakres zamienia w decyzję, zamiast zgadywać.</span></li>
@@ -410,7 +410,7 @@ git clone https://github.com/GeneratorKmin/1997.git</pre>
         <rect class="wx" x="660" y="196" width="240" height="96" rx="8"/>
         <text class="serif h wxt" x="780" y="226" text-anchor="middle">1997: Ostatni Świt</text>
         <text class="s" x="780" y="252" text-anchor="middle">kod i fabuła, CI</text>
-        <text class="s" x="780" y="272" text-anchor="middle">przeniesienie za zgodą Antoniego</text>
+        <text class="s" x="780" y="272" text-anchor="middle">w organizacji od 14.12</text>
         <line class="ln" x1="180" y1="294" x2="180" y2="398" marker-end="url(#a1)"/>
         <line class="ln dash" x1="480" y1="294" x2="480" y2="398" marker-end="url(#a1)"/>
         <line class="ln" x1="780" y1="294" x2="780" y2="398" marker-end="url(#a1)"/>
@@ -502,7 +502,7 @@ pytanie projektowe (fabuła, zakres, zasady, wygląd) to nowa decyzja, nie zgady
 Na koniec: PR z "Closes", raport w 03_ODBIORY/&lt;karta&gt;/, jedna notatka
 01_INBOX/&lt;ja&gt;/RRRR-MM-DD_temat.md z częściami A zmiany, B materiały,
 C konflikty, D prośby.</pre>
-    <p class="note">Dziś w repo 1997 jest ponad 150 plików w agent/. Proponujemy ich nie przenosić hurtem: nowe rzeczy trafiają już do nowych folderów, a stare raporty przechodzą do 99_ARCHIWUM przy okazji porządków (karta T-046).</p>
+    <p class="note">Dziś w repo 1997 jest ponad 150 plików w agent/. Proponujemy ich nie przenosić hurtem: nowe rzeczy trafiają już do nowych folderów, a stare raporty przechodzą do 99_ARCHIWUM przy okazji porządków (karta T-052).</p>
   </div>
 </section>
 
@@ -605,13 +605,13 @@ C konflikty, D prośby.</pre>
     <h2><span class="roman">XII</span>Co jest potrzebne teraz, do środy 16 grudnia</h2>
     <p>Bez tych odpowiedzi etap 0 nie ruszy, a każdy tydzień zwłoki zjada czas na dopracowanie gry.</p>
     <div class="asks">
-      <div class="ask"><h3>Każdy z Was</h3><ul><li>Potwierdzenie swojej roli z sekcji II i realny czas tygodniowo do końca lutego.</li><li>Login na GitHubie i czy grasz w premierę 1997. Kto gra, ten nie dostaje repo 1997.</li><li>Czy ktoś bierze pełne przejście kampanii z pomiarem czasu (T-035).</li></ul></div>
-      <div class="ask"><h3>Johny</h3><ul><li>Który dokument jest obowiązującym kanonem dla wykonawców (T-034).</li><li>Przegląd otwartych decyzji fabularnych D-04, D-07, D-08 (D-13).</li></ul></div>
-      <div class="ask"><h3>Antoni</h3><ul><li>D-01: czy etapy z sekcji III zastępują kamienie milowe z tablicy.</li><li>Potwierdzenie: tryb multiplayer 1997 to wspólne Legendy Kmin na Supabase, a prototyp huba na Cloudflare odchodzi.</li><li>D-11: repo w GeneratorKmin czy u Ciebie, karty jako issues czy w TABLICA.md, CI i wymóg PR do main, admin dla Marcina.</li><li>Zamknięcie kart T-029 do T-032, które od 3.12 czekają w „Do akceptacji".</li></ul></div>
+      <div class="ask"><h3>Każdy z Was</h3><ul><li>Potwierdzenie swojej roli z sekcji II i realny czas tygodniowo do końca lutego.</li><li>Login na GitHubie i czy grasz w premierę 1997. Kto gra, ten nie dostaje repo 1997.</li><li>Czy ktoś bierze pełne przejście kampanii z pomiarem czasu (T-053).</li></ul></div>
+      <div class="ask"><h3>Johny</h3><ul><li>Który dokument jest obowiązującym kanonem dla wykonawców (T-051).</li><li>Przegląd otwartych decyzji fabularnych D-04, D-07, D-08 (D-13).</li></ul></div>
+      <div class="ask"><h3>Antoni</h3><ul><li>D-01: czy etapy z sekcji III zastępują kamienie milowe z tablicy.</li><li>Potwierdzenie: tryb multiplayer 1997 to wspólne Legendy Kmin na Supabase, a prototyp huba na Cloudflare odchodzi.</li><li>D-11: karty jako issues czy dalej w TABLICA.md.</li><li>Scalenie PR #8 z CI, a potem nasz PR z 00_START.md i folderami.</li><li>Odbiór kart T-033 do T-038 i przegląd, kto poza zespołem ma jeszcze dostęp do repo.</li><li>Zamknięcie kart T-029 do T-032, które od 3.12 czekają w „Do akceptacji".</li></ul></div>
       <div class="ask"><h3>Karol</h3><ul><li>Komentarz albo akceptacja tego dokumentu: workflow, foldery, zasady dla agentów.</li></ul></div>
       <div class="ask"><h3>Adrian</h3><ul><li>Co ma liczyć kalkulator wycen kart i od czego startuje: w repo legendy-kmin jest już model wyceny i zakładka „Mechanika i wycena".</li></ul></div>
       <div class="ask"><h3>Właściciel GeneratorKmin</h3><ul><li>Domyślny dostęp członków ustawiony na „brak".</li><li>Zespoły gamedev i gamedev-1997, zaproszenia dla nowych osób, albo rola admina dla Marcina.</li></ul></div>
-      <div class="ask"><h3>Marcin</h3><ul><li>Uaktualnia tablicę 1997 (T-033) i zakłada nowe karty po decyzjach Antoniego.</li><li>Plan dostosowania Legend Kmin do designu Biskupa (T-048).</li><li>Zakłada projekt Supabase i repo gk-multiplayer (P-01).</li><li>Wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
+      <div class="ask"><h3>Marcin</h3><ul><li>Uaktualnia tablicę 1997 (T-050) i zakłada nowe karty po decyzjach Antoniego.</li><li>Plan dostosowania Legend Kmin do designu Biskupa (T-064).</li><li>Zakłada projekt Supabase i repo gk-multiplayer (P-01).</li><li>Wysyła pierwszy status w niedzielę 20 grudnia.</li></ul></div>
     </div>
   </div>
 </section>
@@ -660,19 +660,18 @@ const K=[
   ['D-01','Zakres premiery i etapy zamiast starych kamieni','Antoni + Johny','E0','S',1],
   ['D-15','Hosting plików gier: Cloudflare Pages','Marcin / Antoni','E0','S',1],
   ['D-16','Plan Supabase: darmowy czy płatny','Marcin','E1','S',0],
-  ['D-11','Model pracy: repo w GeneratorKmin, karty jako issues, CI','Antoni, komentuje Karol','E0','S',1],
+  ['D-11','Karty jako issues czy w TABLICA.md','Antoni, komentuje Karol','E0','S',1],
   ['D-12','Co zbieramy od graczy na potrzeby LARP-a','Johny + Adrian','E1','S',0],
   ['D-02','Dziennik bez tytułów przyszłych misji','Johny','E2','S',0],
   ['D-13','Przegląd D-04, D-07, D-08: co nadal blokuje','Johny','E1','S',0],
   ['D-03','Ryzyko prawne: wizerunki realnych osób','Antoni + Johny','E3','S',1]]],
  ['Do wzięcia','','w kolejności etapów',[
-  ['T-033','Uaktualnić tablicę, zamknąć zmergowane karty','Marcin','E0','S',1],
-  ['T-003','CI na każdym PR i ochrona main','Marcin / Antoni','E0','S',1],
-  ['T-034','Wskazać jedno obowiązujące źródło kanonu','Johny','E0','S',0],
-  ['T-046','Układ folderów 00-99 i 00_START.md','Marcin','E0','S',0],
-  ['T-035','Pełne przejście nowej gry M1-M6 z pomiarem czasu','?','E1','M',1],
-  ['T-048','Legendy Kmin w szacie Biskupa','Marcin','E1-E2','L',0],
-  ['T-049','Kalkulator wycen kart Legend Kmin','Adrian','E1-E2','M',0],
+  ['T-050','Uaktualnić tablicę, zamknąć zmergowane karty','Marcin','E0','S',1],
+  ['T-051','Wskazać jedno obowiązujące źródło kanonu','Johny','E0','S',0],
+  ['T-052','Układ folderów 00-99 i 00_START.md','Marcin','E0','S',0],
+  ['T-053','Pełne przejście nowej gry M1-M6 z pomiarem czasu','?','E1','M',1],
+  ['T-064','Legendy Kmin w szacie Biskupa','Marcin','E1-E2','L',0],
+  ['T-065','Kalkulator wycen kart Legend Kmin','Adrian','E1-E2','M',0],
   ['P-01','Projekt Supabase, schemat bazy i reguły dostępu','Marcin / Antoni','E0-E1','M',1],
   ['P-02','Konto GK: logowanie i profil gracza','Marcin','E1','M',1],
   ['P-03','Silnik Legend Kmin jako wspólny pakiet','Marcin','E1','L',1],
@@ -684,30 +683,33 @@ const K=[
   ['P-09','Zapis ruchów i ziarna, odtwarzanie partii','Marcin','E2','M',0],
   ['P-10','Pakiet dla kolejnych gier','?','faza 2','L',0],
   ['P-11','Wspólny ranking ponad grami','?','faza 2','M',0],
-  ['T-037','Wydanie z GitHub Actions, hosting z HTTP Range','Marcin / Antoni','E1','M',1],
+  ['T-054','Wydanie z GitHub Actions, hosting z HTTP Range','Marcin / Antoni','E1','M',1],
   ['T-008','Testy E2E najważniejszych ścieżek','Marcin / Antoni','E1','M',0],
   ['T-014','Pierwsze wczytanie poniżej 3 sekund','Marcin / Antoni','E1','M',0],
-  ['T-038','Poprawki blokad z pełnego przejścia','Johny + Antoni + agenci','E2','L',1],
+  ['T-055','Poprawki blokad z pełnego przejścia','Johny + Antoni + agenci','E2','L',1],
   ['T-017','Pierwsze minuty gry','Johny + Antoni','E2','M',0],
   ['T-007','Ekran końca misji','Antoni + Johny','E2','M',0],
-  ['T-039','Pogłębienie misji, karta na misję','Johny + agenci','E2','L',0],
+  ['T-056','Pogłębienie misji, karta na misję','Johny + agenci','E2','L',0],
   ['T-015','Sprawy mieszkańców do ośmiu','Johny','E2','L',0],
-  ['T-040','Walka w minimalnym zakresie','?','E2','M',0],
+  ['T-057','Walka w minimalnym zakresie','?','E2','M',0],
   ['T-004','Rejestr przedmiotów i gospodarka','?','E2','L',0],
-  ['T-041','Oprawa: głosy, dźwięk otoczenia, animatik','Antoni + Johny','E3','L',0],
+  ['T-058','Oprawa: głosy, dźwięk otoczenia, animatik','Antoni + Johny','E3','L',0],
   ['T-013','Wymiana grafik i głosów z porzuconego wariantu','Antoni','E3','M',0],
   ['T-018','Licencje i THIRD-PARTY.md','Marcin / Antoni','E3','M',1],
-  ['T-042','Pełny przebieg kampanii z zegarem premierowym','?','E3','M',1],
-  ['T-043','Próba wydania, test zegara, kopia i wycofanie','Marcin / Antoni','E4','M',1],
-  ['T-044','Dyżur premierowy 23-28.02','zespół 1997','E5','S',1],
-  ['T-045','Pakiet przekazania do LARP','Johny','E6','S',1]]],
- ['W toku','','limit: dwie karty na osobę',[]],
- ['Do akceptacji','','zmergowane, Antoni zamyka',[
+  ['T-059','Pełny przebieg kampanii z zegarem premierowym','?','E3','M',1],
+  ['T-060','Próba wydania, test zegara, kopia i wycofanie','Marcin / Antoni','E4','M',1],
+  ['T-061','Dyżur premierowy 23-28.02','zespół 1997','E5','S',1],
+  ['T-062','Pakiet przekazania do LARP','Johny','E6','S',1]]],
+ ['W toku','','limit: dwie karty na osobę',[
+  ['T-003','CI na każdym PR, szablon PR, zasady pracy (PR #8)','Antoni','E0','S',1]]],
+ ['Do akceptacji','','zmergowane, czekają na odbiór',[
+  ['T-033 do T-038','Prace Codexa z 13-14.12: trasy, rozmowy, przebudowa misji (6 kart)','Codex','14.12','L',0],
   ['T-029','README i instrukcja testowania','Codex','3.12','S',0],
   ['T-030','Publikacja rev179 do main','Codex','3.12','M',0],
   ['T-031','Kalibracja skali postaci rev180','Codex','3.12','M',0],
   ['T-032','Publikacja rev181 dla testerów','Codex','3.12','M',0]]],
  ['Zrobione','','decyzje i prace do dziś',[
+  ['','Repo 1997 przeniesione do GeneratorKmin','Antoni','14.12','S',0],
   ['D-10','Multiplayer: Legendy Kmin jako wspólna platforma','Marcin','13.12','S',0],
   ['D-14','Zaplecze danych: Supabase dla wszystkich gier','Marcin','13.12','S',0],
   ['T-001','Szata „papier Henryka" i tablica (PR #1)','Marcin','16.11','M',0],
@@ -718,7 +720,7 @@ const K=[
  ['Zastąpione','','przez wspólny multiplayer, karty P-',[
   ['T-019','Konta graczy w multiplayerze','-','P-','M',0],
   ['T-025','Zasady pojedynków','-','P-','M',0],
-  ['T-047','Silnik pojedynków na serwerze (dawne drugie T-026)','-','P-','L',0],
+  ['T-063','Silnik pojedynków na serwerze (dawne drugie T-026)','-','P-','L',0],
   ['T-027','Ekran pojedynku','-','P-','M',0],
   ['T-028','Wyzwania i ranking','-','P-','M',0],
   ['T-020','Szata w hubie multiplayera','-','P-','S',0]]]];
